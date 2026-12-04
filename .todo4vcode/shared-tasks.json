@@ -170,8 +170,8 @@
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 5000,
       "subtasks": [
@@ -210,12 +210,12 @@
     {
       "id": "T-06",
       "text": "T-06 · Player",
-      "description": "Goal: The brief's Player factory: human or computer, each with its own board.\nFiles: src/lib/player.ts, src/lib/player.test.ts",
+      "description": "Goal: The brief's Player factory: human or computer, each with its own board.\nFiles: src/lib/player.ts, src/lib/player.test.ts\nChanged:\nsrc/lib/player.ts\nsrc/lib/player.test.ts",
       "tags": [
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 6000,
@@ -223,17 +223,17 @@
         {
           "id": "T-06-d1",
           "text": "DoD: createPlayer(kind) returns a human or computer player with its own empty board",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-06-d2",
           "text": "DoD: Vitest covers both kinds and shows two players never share a board",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-06-d3",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
