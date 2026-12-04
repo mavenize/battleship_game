@@ -10,8 +10,8 @@
         "phase-0"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796381786767,
       "order": 1000,
       "subtasks": [
@@ -85,12 +85,12 @@
     {
       "id": "T-03",
       "text": "T-03 · Types and data",
-      "description": "Goal: Shared game types and every content constant the app reads.\nFiles: src/types/game.ts, src/data/board.ts, src/data/fleet.ts, src/data/copy.ts",
+      "description": "Goal: Shared game types and every content constant the app reads.\nFiles: src/types/game.ts, src/data/board.ts, src/data/fleet.ts, src/data/copy.ts\nChanged:\nsrc/types/game.ts\nsrc/data/board.ts\nsrc/data/fleet.ts\nsrc/data/copy.ts",
       "tags": [
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 3000,
@@ -98,27 +98,27 @@
         {
           "id": "T-03-d1",
           "text": "DoD: src/types/game.ts exports Coord, Orientation, ShipId, Ship, PlacedShip, Board, ShotResult, Phase, Mode, PlayerId, GameState and GameAction, as string-literal unions with no enums",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-03-d2",
           "text": "DoD: src/data/board.ts exports BOARD_SIZE = 14",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-03-d3",
           "text": "DoD: src/data/fleet.ts exports FLEET with the six ships and lengths from plan.md",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-03-d4",
           "text": "DoD: src/data/copy.ts holds STRATEGY PANEL verbatim plus every other UI string and aria-label",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-03-d5",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
