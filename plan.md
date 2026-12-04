@@ -84,6 +84,10 @@ The battle view, hit, miss and sunk markers, the game-over dialog and the 2-play
 
 No third-party embeds, analytics or network calls.
 
+### Deploy (agreed with the user, T-25)
+
+`dist/` stays out of `main`. Each deploy pushes the build as a single fresh commit to the `gh-pages` branch, which GitHub Pages serves from its root. This replaces the `git add dist -f` and `git subtree push` steps in `CLAUDE.md`. The commands are in the README.
+
 ### Accessibility
 
 - Board cells are `<button>`s with labels such as `Row 3, column 7, miss`.

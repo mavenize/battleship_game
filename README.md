@@ -68,13 +68,19 @@ docs/diagrams/ module map and data flow (Excalidraw sources and SVG exports)
 
 The site is a static build served from GitHub Pages at `/battleship_game/`. `vite.config.ts` uses relative asset paths (`base: "./"`), so the same build works from any sub-path.
 
+`dist/` is git-ignored and never committed to `main`. Each deploy publishes it as a fresh single commit on the `gh-pages` branch:
+
 ```sh
 npm run build
-git add dist -f
-git commit -m "chore: deploy"
-git push origin main
-git subtree push --prefix dist origin gh-pages
+touch dist/.nojekyll
+git -C dist init -q -b gh-pages
+git -C dist add -A
+git -C dist commit -q -m "chore: deploy"
+git -C dist push -f "$(git remote get-url origin)" gh-pages
+rm -rf dist/.git
 ```
+
+GitHub Pages serves the `gh-pages` branch from its root (Settings → Pages).
 
 ## Credits
 
