@@ -2,10 +2,11 @@ import styles from "./App.module.css";
 import { copy, playerName } from "./data/copy.ts";
 import { useGame } from "./hooks/useGame.ts";
 import { newSeed } from "./lib/random.ts";
-import { opponentOf } from "./lib/game.ts";
+import { handoffNext, opponentOf } from "./lib/game.ts";
 import { BattleScreen } from "./sections/BattleScreen.tsx";
 import { GameOverDialog } from "./sections/GameOverDialog.tsx";
 import { ModeSelect } from "./sections/ModeSelect.tsx";
+import { PassDeviceScreen } from "./sections/PassDeviceScreen.tsx";
 import { StrategyPanel } from "./sections/StrategyPanel.tsx";
 import type { GameState, PlayerId } from "./types/game.ts";
 
@@ -62,8 +63,12 @@ export function App() {
           twoPlayer={twoPlayer}
         />
       ) : (
-        // Placeholder until the pass-device screen is built (T-23).
-        <h1 className={styles.placeholder}>{copy.handoff.title}</h1>
+        <PassDeviceScreen
+          nextPlayer={playerName(state.turn, true)}
+          next={handoffNext(state)}
+          lastShot={state.lastShot}
+          onContinue={() => dispatch({ type: "handoffDone" })}
+        />
       )}
       {state.phase === "over" && state.winner ? (
         <GameOverDialog

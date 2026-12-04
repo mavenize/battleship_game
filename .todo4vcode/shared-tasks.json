@@ -765,8 +765,8 @@
         "phase-2"
       ],
       "priority": "Could",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 22000,
       "subtasks": [
@@ -790,12 +790,12 @@
     {
       "id": "T-23",
       "text": "T-23 · Pass-device screen",
-      "description": "Goal: Extra credit: hides both boards between turns in 2-player mode.\nFiles: src/sections/PassDeviceScreen.tsx, src/sections/PassDeviceScreen.module.css, src/App.tsx",
+      "description": "Goal: Extra credit: hides both boards between turns in 2-player mode.\nFiles: src/sections/PassDeviceScreen.tsx, src/sections/PassDeviceScreen.module.css, src/App.tsx\nChanged:\nsrc/sections/PassDeviceScreen.tsx\nsrc/sections/PassDeviceScreen.module.css\nsrc/App.tsx\nsrc/App.module.css",
       "tags": [
         "phase-2"
       ],
       "priority": "Could",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 23000,
@@ -803,17 +803,17 @@
         {
           "id": "T-23-d1",
           "text": "DoD: Covers both boards between turns and names the next player",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-23-d2",
           "text": "DoD: Continue dispatches handoffDone, and no board content is visible during the handoff",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-23-d3",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
