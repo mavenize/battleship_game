@@ -560,8 +560,8 @@
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 16000,
       "subtasks": [
@@ -595,12 +595,12 @@
     {
       "id": "T-17",
       "text": "T-17 · Drag-and-drop placement",
-      "description": "Goal: Drag ships from the dock to the board with Pointer Events, and rotate them.\nFiles: src/hooks/useShipDrag.ts, src/sections/StrategyPanel.tsx, src/components/ShipDock.tsx, src/components/Board.tsx",
+      "description": "Goal: Drag ships from the dock to the board with Pointer Events, and rotate them.\nFiles: src/hooks/useShipDrag.ts, src/sections/StrategyPanel.tsx, src/components/ShipDock.tsx, src/components/Board.tsx\nChanged:\nsrc/hooks/useShipDrag.ts\nsrc/sections/StrategyPanel.tsx\nsrc/sections/StrategyPanel.module.css\nsrc/components/ShipDock.tsx\nsrc/components/ShipDock.module.css\nsrc/components/ShipSprite.tsx\nsrc/components/ShipSprite.module.css\nsrc/components/Board.tsx\nsrc/components/Board.module.css\nsrc/data/copy.ts\nsrc/App.tsx",
       "tags": [
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 17000,
@@ -608,27 +608,27 @@
         {
           "id": "T-17-d1",
           "text": "DoD: Ships drag from the dock to the board with both mouse and touch",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-17-d2",
           "text": "DoD: A preview shows whether the drop is valid, and an invalid drop snaps back to the dock",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-17-d3",
           "text": "DoD: Placed ships can be dragged again, rotated by click, tap or the R key, and dragged back to the dock",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-17-d4",
           "text": "DoD: A keyboard user can place a ship without dragging",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-17-d5",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },

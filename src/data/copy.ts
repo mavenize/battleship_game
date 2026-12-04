@@ -31,13 +31,11 @@ export const copy = {
     clear: "Clear board",
     start: "Start battle",
     instructions:
-      "Drag each ship onto the board. Tap a placed ship or press R while dragging to rotate it. Shuffle places the whole fleet at random.",
+      "Drag each ship onto the board. Tap a placed ship to rotate it, or press R while dragging. Drag a ship off the board to return it to the dock. With the keyboard, press Enter on a ship to pick it up, move it with the arrow keys, press R to rotate it and Enter to drop it. On a placed ship, Enter picks it up again, R rotates it and Delete returns it to the dock. Shuffle places the whole fleet at random.",
     dockShip: (name: string, length: number) =>
       `${name}, ${length} squares. Press Enter to pick it up.`,
-    placedShip: (name: string) =>
-      `${name}. Press Enter to rotate, Delete to return it to the dock.`,
     keyboardPlacing: (name: string) =>
-      `Placing ${name}. Move with the arrow keys, R to rotate, Enter to drop, Escape to cancel.`,
+      `Placing the ${name}. Move with the arrow keys, R to rotate, Enter to drop, Escape to cancel.`,
     shipPlaced: (name: string) => `${name} placed.`,
     shipReturned: (name: string) => `${name} returned to the dock.`,
     cannotPlace: "That ship does not fit there.",

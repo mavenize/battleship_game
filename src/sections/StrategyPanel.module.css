@@ -101,3 +101,23 @@
     margin-bottom: 1.25rem;
   }
 }
+
+/* The ship under the pointer while it is dragged off the board. */
+.ghost {
+  position: fixed;
+  z-index: 10;
+  top: var(--y);
+  left: var(--x);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.ghost.vertical {
+  translate: calc(var(--cell-size) * -0.5)
+    calc(var(--cell-size) * (var(--grab) + 0.5) * -1);
+}
+
+.ghost.horizontal {
+  translate: calc(var(--cell-size) * (var(--grab) + 0.5) * -1)
+    calc(var(--cell-size) * -0.5);
+}

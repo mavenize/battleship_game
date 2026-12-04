@@ -31,3 +31,22 @@
     column-gap: calc(var(--cell-size) * 0.9);
   }
 }
+
+.ship {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: grab;
+  touch-action: none;
+}
+
+.ship:active {
+  cursor: grabbing;
+}
+
+.ship:focus-visible {
+  outline: 3px solid var(--color-neon);
+  outline-offset: 4px;
+}

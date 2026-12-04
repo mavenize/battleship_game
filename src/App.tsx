@@ -22,6 +22,10 @@ export function App() {
       {state.phase === "placement" ? (
         <StrategyPanel
           board={placing.board}
+          onPlaceShip={(shipId, origin, orientation) =>
+            dispatch({ type: "placeShip", shipId, origin, orientation })
+          }
+          onRemoveShip={(shipId) => dispatch({ type: "removeShip", shipId })}
           onShuffle={() => dispatch({ type: "shuffle", seed: newSeed() })}
           onClear={() => dispatch({ type: "clear" })}
           onStart={() => dispatch({ type: "start", seed: newSeed() })}

@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react";
+import type { CSSProperties, PointerEvent } from "react";
 import styles from "./ShipSprite.module.css";
 import type { Coord, Orientation, ShipSpec } from "../types/game.ts";
 
@@ -9,6 +9,10 @@ export type ShipSpriteProps = {
   at?: Coord;
   /** Dim the sprite, for a sunk ship or one being dragged away. */
   faded?: boolean;
+  /** Show the sprite as a placement preview: green if it fits, red if not. */
+  preview?: "ok" | "bad";
+  /** Makes the sprite a drag handle. */
+  onPointerDown?: (event: PointerEvent<HTMLElement>) => void;
   className?: string;
 };
 
@@ -21,6 +25,8 @@ export function ShipSprite({
   orientation,
   at,
   faded = false,
+  preview,
+  onPointerDown,
   className = "",
 }: ShipSpriteProps) {
   const vars = {
@@ -34,8 +40,12 @@ export function ShipSprite({
         styles[orientation],
         at ? styles.placed : "",
         faded ? styles.faded : "",
+        preview === "ok" ? styles.previewOk : "",
+        preview === "bad" ? styles.previewBad : "",
+        onPointerDown ? styles.handle : "",
         className,
       ].join(" ")}
+      onPointerDown={onPointerDown}
       // TypeScript's CSSProperties does not know custom properties (CLAUDE.md).
       style={vars as CSSProperties}
     >

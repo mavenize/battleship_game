@@ -43,3 +43,24 @@
 .faded {
   opacity: 0.4;
 }
+
+/* A sprite that can be dragged: it takes the pointer for its whole footprint. */
+.handle {
+  pointer-events: auto;
+  cursor: grab;
+  touch-action: none;
+}
+
+.handle:active {
+  cursor: grabbing;
+}
+
+.previewOk,
+.previewBad {
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.previewBad .image {
+  filter: drop-shadow(0 0 6px var(--color-hit-glow)) saturate(0.4);
+}

@@ -4,6 +4,7 @@ import {
   type CSSProperties,
   type KeyboardEvent,
   type ReactNode,
+  type RefObject,
 } from "react";
 import styles from "./Board.module.css";
 import { copy } from "../data/copy.ts";
@@ -26,10 +27,23 @@ export type BoardProps = {
   onFire?: (coord: Coord) => void;
   /** Target mode: true while the player may not fire (the enemy's turn). */
   locked?: boolean;
-  /** Place mode: called when a cell is pressed. */
-  onCellPress?: (coord: Coord) => void;
+  /** Place mode: called when a cell is pressed, by pointer or by keyboard. */
+  onCellPress?: (coord: Coord, viaKeyboard: boolean) => void;
+  /** Place mode: called when a cell takes keyboard focus. */
+  onCellFocus?: (coord: Coord) => void;
+  /** Place mode: keys pressed on a cell, other than the arrow keys. */
+  onCellKeyDown?: (event: KeyboardEvent<HTMLElement>, coord: Coord) => void;
+  /** Place mode: cells to highlight where a ship would go. */
+  preview?: BoardPreview | null;
+  /** The element holding the cells, for pointer hit-testing and focus. */
+  gridRef?: RefObject<HTMLDivElement | null>;
   /** Drawn over the cells, such as ship sprites. */
   children?: ReactNode;
+};
+
+export type BoardPreview = {
+  readonly cells: readonly Coord[];
+  readonly valid: boolean;
 };
 
 const KEY_STEP: Record<string, Coord> = {
@@ -51,10 +65,19 @@ export function Board({
   onFire,
   locked = false,
   onCellPress,
+  onCellFocus,
+  onCellKeyDown,
+  preview = null,
+  gridRef,
   children,
 }: BoardProps) {
   const [focus, setFocus] = useState<Coord>({ row: 0, col: 0 });
-  const cellsRef = useRef<HTMLDivElement>(null);
+  const ownRef = useRef<HTMLDivElement>(null);
+  const cellsRef = gridRef ?? ownRef;
+  const previewKeys = new Set(
+    preview?.cells.map((cell) => `${cell.row}-${cell.col}`),
+  );
+  const previewClass = preview?.valid ? styles.previewOk : styles.previewBad;
   const interactive = mode !== "own";
   const revealShips = mode !== "target";
 
@@ -83,13 +106,13 @@ export function Board({
       ?.focus();
   }
 
-  function press(coord: Coord) {
+  function press(coord: Coord, viaKeyboard: boolean) {
     if (mode === "target") {
       if (!locked && onFire && !isShot(board, coord)) {
         onFire(coord);
       }
     } else if (mode === "place") {
-      onCellPress?.(coord);
+      onCellPress?.(coord, viaKeyboard);
     }
   }
 
@@ -99,8 +122,12 @@ export function Board({
       const coord = { row, col };
       const view = cellView(board, coord, revealShips);
       const name = copy.board.cell(row, col, view);
-      const className = `${styles.cell} ${styles[view]}`;
       const key = `${row}-${col}`;
+      const className = [
+        styles.cell,
+        styles[view],
+        previewKeys.has(key) ? previewClass : "",
+      ].join(" ");
 
       if (!interactive) {
         cells.push(
@@ -120,8 +147,15 @@ export function Board({
           tabIndex={focus.row === row && focus.col === col ? 0 : -1}
           data-row={row}
           data-col={col}
-          onFocus={() => setFocus(coord)}
-          onClick={() => press(coord)}
+          onFocus={() => {
+            setFocus(coord);
+            onCellFocus?.(coord);
+          }}
+          // detail is 0 when Enter or Space pressed the button.
+          onClick={(event) => press(coord, event.detail === 0)}
+          onKeyDown={
+            onCellKeyDown ? (event) => onCellKeyDown(event, coord) : undefined
+          }
         />,
       );
     }
