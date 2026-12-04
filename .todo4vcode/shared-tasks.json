@@ -305,8 +305,8 @@
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 9000,
       "subtasks": [
@@ -345,12 +345,12 @@
     {
       "id": "T-10",
       "text": "T-10 · Styles: tokens, fonts, base",
-      "description": "Goal: Design tokens, the self-hosted stencil font and the page background, taken from the design.\nFiles: src/styles/tokens.css, src/styles/fonts.css, src/styles/base.css, src/assets/fonts/, src/assets/background, src/main.tsx",
+      "description": "Goal: Design tokens, the self-hosted stencil font and the page background, taken from the design.\nFiles: src/styles/tokens.css, src/styles/fonts.css, src/styles/base.css, src/assets/fonts/, src/assets/background, src/main.tsx\nChanged:\nsrc/styles/tokens.css\nsrc/styles/fonts.css\nsrc/styles/base.css\nsrc/assets/fonts/stardos-stencil-latin-700-normal.woff2\nsrc/assets/fonts/StardosStencil-OFL.txt\nsrc/main.tsx\nplan.md",
       "tags": [
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 10000,
@@ -358,22 +358,22 @@
         {
           "id": "T-10-d1",
           "text": "DoD: Every colour is a token in tokens.css, sampled from battleship_screen.png",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-10-d2",
           "text": "DoD: The stencil title font is self-hosted, and its name and licence are recorded in plan.md",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-10-d3",
-          "text": "DoD: The page background (dark texture with a faint green grid) matches the design at 1024 px and wider",
-          "completed": false
+          "text": "DoD: The page background (dark diagonal texture, lighter centre) matches the design at 1024 px and wider. The faint grid past the board edge is drawn by Board (T-14)",
+          "completed": true
         },
         {
           "id": "T-10-d4",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
@@ -493,6 +493,11 @@
         {
           "id": "T-14-d1",
           "text": "DoD: Renders BOARD_SIZE x BOARD_SIZE cell buttons in a CSS grid with the design's border and glow",
+          "completed": false
+        },
+        {
+          "id": "T-14-d6",
+          "text": "DoD: In place mode a faint grid continues past the board edge and fades out, as in the design",
           "completed": false
         },
         {

@@ -75,12 +75,12 @@ The battle view, hit, miss and sunk markers, the game-over dialog and the 2-play
 
 ### Assets and sources
 
-| Asset                       | Source                                                                                                  |
-| --------------------------- | ------------------------------------------------------------------------------------------------------- |
-| Ship sprites (6)            | Cut out of `battleship_screen.png` as transparent PNGs, unless the client sends originals               |
-| Shuffle and trash icons     | Redrawn as inline SVG, coloured from `tokens.css`                                                       |
-| Title typeface              | A self-hosted, open-licence stencil font that matches the design, until the client names the original   |
-| Background texture and glow | CSS gradients and a grid built from tokens, with the texture cut from the design if CSS cannot match it |
+| Asset                       | Source                                                                                                                                                                                                                        |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Ship sprites (6)            | Cut out of `battleship_screen.png` as transparent PNGs, unless the client sends originals                                                                                                                                     |
+| Shuffle and trash icons     | Redrawn as inline SVG, coloured from `tokens.css`                                                                                                                                                                             |
+| Title typeface              | **Stardos Stencil Bold** (Vernon Adams, SIL Open Font License 1.1), self-hosted as woff2 from the Fontsource package, with its licence in `src/assets/fonts/StardosStencil-OFL.txt`. Used until the client names the original |
+| Background texture and glow | CSS gradients and a grid built from tokens, with the texture cut from the design if CSS cannot match it                                                                                                                       |
 
 No third-party embeds, analytics or network calls.
 
@@ -176,6 +176,7 @@ App                              useGame() → { state, dispatch }
 - `tokens.css` holds the neon green, glow, panel and background colours, the cell size and the breakpoints' spacing.
 - Icons are SVG files used as CSS `mask-image`, coloured with `background-color: var(--color-neon)`. That keeps every colour in tokens and needs no SVG component.
 - The board's cell size is a CSS custom property, so `ShipSprite` lengths and the small "own" board scale from one value.
+- The page background in `base.css` is the dark diagonal-stripe texture with a lighter centre. The faint green grid that continues past the board's edge (about four cells, fading out) is drawn by `Board` as a halo in its own coordinate space, so it always lines up with the cells at every width.
 
 ## Tasks
 

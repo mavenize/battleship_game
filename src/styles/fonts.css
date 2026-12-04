@@ -1,0 +1,12 @@
+/*
+ * Stardos Stencil Bold by Vernon Adams, SIL Open Font License 1.1
+ * (src/assets/fonts/StardosStencil-OFL.txt). Self-hosted, latin subset.
+ */
+@font-face {
+  font-family: "Stardos Stencil";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/stardos-stencil-latin-700-normal.woff2")
+    format("woff2");
+}
