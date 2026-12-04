@@ -90,8 +90,8 @@
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 3000,
       "subtasks": [
@@ -125,12 +125,12 @@
     {
       "id": "T-04",
       "text": "T-04 · Ship",
-      "description": "Goal: The brief's Ship factory as pure functions, unit-tested.\nFiles: src/lib/ship.ts, src/lib/ship.test.ts",
+      "description": "Goal: The brief's Ship factory as pure functions, unit-tested.\nFiles: src/lib/ship.ts, src/lib/ship.test.ts\nChanged:\nsrc/lib/ship.ts\nsrc/lib/ship.test.ts",
       "tags": [
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 4000,
@@ -138,27 +138,27 @@
         {
           "id": "T-04-d1",
           "text": "DoD: createShip(id, length) returns a ship with 0 hits",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-04-d2",
           "text": "DoD: hitShip returns a new ship with one more hit and leaves the original unchanged",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-04-d3",
           "text": "DoD: isSunk is true only once hits reach the ship's length",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-04-d4",
           "text": "DoD: Vitest covers createShip, hitShip and isSunk",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-04-d5",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
