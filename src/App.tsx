@@ -1,31 +1,46 @@
 import styles from "./App.module.css";
-import { copy } from "./data/copy.ts";
+import { copy, playerName } from "./data/copy.ts";
 import { useGame } from "./hooks/useGame.ts";
 import { newSeed } from "./lib/random.ts";
 import { opponentOf } from "./lib/game.ts";
 import { BattleScreen } from "./sections/BattleScreen.tsx";
 import { GameOverDialog } from "./sections/GameOverDialog.tsx";
+import { ModeSelect } from "./sections/ModeSelect.tsx";
 import { StrategyPanel } from "./sections/StrategyPanel.tsx";
-import type { Phase } from "./types/game.ts";
+import type { GameState, PlayerId } from "./types/game.ts";
 
-/** Placeholder headings until each phase's section is built (T-22, T-23). */
-const PLACEHOLDER: Record<
-  Exclude<Phase, "placement" | "battle" | "over">,
-  string
-> = {
-  mode: copy.mode.title,
-  handoff: copy.handoff.title,
-};
+/** The line under the shot report: whose turn it is, or how the game ended. */
+function turnText(state: GameState, viewer: PlayerId): string {
+  const twoPlayer = state.mode === "twoPlayer";
+  if (state.phase === "over" && state.winner) {
+    if (twoPlayer) {
+      return copy.gameOver.playerWinsDetail(playerName(state.winner, true));
+    }
+    return state.winner === viewer
+      ? copy.gameOver.winDetail
+      : copy.gameOver.loseDetail;
+  }
+  if (twoPlayer) {
+    return copy.battle.playerTurn(playerName(state.turn, true));
+  }
+  return state.turn === viewer ? copy.battle.yourTurn : copy.battle.enemyTurn;
+}
 
 export function App() {
   const { state, dispatch } = useGame();
+  const twoPlayer = state.mode === "twoPlayer";
   const placing = state.players[state.turn];
   // Against the computer the screen always shows the human's point of view.
-  const viewer = state.mode === "computer" ? "p1" : state.turn;
+  // With two players it shows the point of view of whoever holds the device.
+  const viewer = twoPlayer ? state.turn : "p1";
 
   return (
     <main className={styles.app}>
-      {state.phase === "placement" ? (
+      {state.phase === "mode" ? (
+        <ModeSelect
+          onChoose={(mode) => dispatch({ type: "chooseMode", mode })}
+        />
+      ) : state.phase === "placement" ? (
         <StrategyPanel
           board={placing.board}
           onPlaceShip={(shipId, origin, orientation) =>
@@ -41,25 +56,19 @@ export function App() {
           ownBoard={state.players[viewer].board}
           targetBoard={state.players[opponentOf(viewer)].board}
           lastShot={state.lastShot}
-          turnText={
-            state.phase === "over"
-              ? state.winner === viewer
-                ? copy.gameOver.winDetail
-                : copy.gameOver.loseDetail
-              : state.turn === viewer
-                ? copy.battle.yourTurn
-                : copy.battle.enemyTurn
-          }
+          turnText={turnText(state, viewer)}
           locked={state.phase !== "battle" || state.turn !== viewer}
           onFire={(coord) => dispatch({ type: "fire", coord })}
+          twoPlayer={twoPlayer}
         />
       ) : (
-        <h1 className={styles.placeholder}>{PLACEHOLDER[state.phase]}</h1>
+        // Placeholder until the pass-device screen is built (T-23).
+        <h1 className={styles.placeholder}>{copy.handoff.title}</h1>
       )}
       {state.phase === "over" && state.winner ? (
         <GameOverDialog
           winner={state.winner}
-          twoPlayer={state.mode === "twoPlayer"}
+          twoPlayer={twoPlayer}
           onPlayAgain={() => dispatch({ type: "restart" })}
         />
       ) : null}

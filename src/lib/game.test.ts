@@ -1,8 +1,10 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import {
   gameReducer,
+  handoffNext,
   initialState,
   isFleetComplete,
+  newGame,
   opponentOf,
 } from "./game.ts";
 import {
@@ -342,6 +344,165 @@ describe("restart", () => {
   it("returns to the Strategy Panel with empty boards in the same mode", () => {
     const state = gameReducer(battle(), { type: "restart" });
     expect(state).toEqual(initialState());
+  });
+});
+
+describe("mode choice", () => {
+  it("a new game opens on the mode choice", () => {
+    expect(newGame().phase).toBe("mode");
+  });
+
+  it("chooseMode starts placement in the chosen mode", () => {
+    const vsComputer = gameReducer(newGame(), {
+      type: "chooseMode",
+      mode: "computer",
+    });
+    expect(vsComputer).toEqual(initialState("computer"));
+    const twoPlayer = gameReducer(newGame(), {
+      type: "chooseMode",
+      mode: "twoPlayer",
+    });
+    expect(twoPlayer).toEqual(initialState("twoPlayer"));
+    expect(twoPlayer.players.p2.kind).toBe("human");
+  });
+
+  it("placement is ignored until a mode is chosen, and chooseMode after", () => {
+    const state = newGame();
+    expect(gameReducer(state, { type: "shuffle", seed: 1 })).toBe(state);
+    const placing = initialState("twoPlayer");
+    expect(gameReducer(placing, { type: "chooseMode", mode: "computer" })).toBe(
+      placing,
+    );
+  });
+});
+
+describe("two players on one device", () => {
+  /** Both fleets placed, with the device handed back to Player 1. */
+  function twoPlayerBattle(): GameState {
+    return run(
+      initialState("twoPlayer"),
+      { type: "shuffle", seed: 1 },
+      { type: "start", seed: 0 },
+      { type: "handoffDone" },
+      { type: "shuffle", seed: 2 },
+      { type: "start", seed: 0 },
+      { type: "handoffDone" },
+    );
+  }
+
+  it("Player 1 places, then hands over for Player 2 to place", () => {
+    const afterP1 = run(
+      initialState("twoPlayer"),
+      { type: "shuffle", seed: 1 },
+      { type: "start", seed: 0 },
+    );
+    expect(afterP1.phase).toBe("handoff");
+    expect(afterP1.turn).toBe("p2");
+    expect(handoffNext(afterP1)).toBe("placement");
+    // Player 2's board is untouched by Player 1's placement.
+    expect(afterP1.players.p2.board).toEqual(createBoard());
+
+    const p2Placing = gameReducer(afterP1, { type: "handoffDone" });
+    expect(p2Placing.phase).toBe("placement");
+    expect(p2Placing.turn).toBe("p2");
+    const shuffled = gameReducer(p2Placing, { type: "shuffle", seed: 2 });
+    expect(isFleetComplete(shuffled.players.p2.board)).toBe(true);
+    expect(shuffled.players.p1.board).toEqual(afterP1.players.p1.board);
+  });
+
+  it("after both fleets are placed, Player 1 fires first", () => {
+    const afterP2 = run(
+      initialState("twoPlayer"),
+      { type: "shuffle", seed: 1 },
+      { type: "start", seed: 0 },
+      { type: "handoffDone" },
+      { type: "shuffle", seed: 2 },
+      { type: "start", seed: 0 },
+    );
+    expect(afterP2.phase).toBe("handoff");
+    expect(afterP2.turn).toBe("p1");
+    expect(handoffNext(afterP2)).toBe("battle");
+
+    const state = twoPlayerBattle();
+    expect(state.phase).toBe("battle");
+    expect(state.turn).toBe("p1");
+    expect(state.lastShot).toBeNull();
+  });
+
+  it("hands the device over after every shot, keeping the shot to report", () => {
+    const fired = gameReducer(twoPlayerBattle(), {
+      type: "fire",
+      coord: { row: 0, col: 0 },
+    });
+    expect(fired.phase).toBe("handoff");
+    expect(fired.turn).toBe("p2");
+    expect(fired.lastShot?.by).toBe("p1");
+    // No shots during the handoff.
+    expect(
+      gameReducer(fired, { type: "fire", coord: { row: 1, col: 1 } }),
+    ).toBe(fired);
+
+    const p2Turn = gameReducer(fired, { type: "handoffDone" });
+    expect(p2Turn.phase).toBe("battle");
+    expect(p2Turn.turn).toBe("p2");
+    expect(p2Turn.lastShot).toEqual(fired.lastShot);
+
+    const back = run(
+      p2Turn,
+      { type: "fire", coord: { row: 5, col: 5 } },
+      { type: "handoffDone" },
+    );
+    expect(back.turn).toBe("p1");
+    expect(
+      back.players.p1.board.hits.length + back.players.p1.board.misses.length,
+    ).toBe(1);
+  });
+
+  it("the computer never fires in two-player mode", () => {
+    const state = twoPlayerBattle();
+    const after = gameReducer(state, {
+      type: "fire",
+      coord: { row: 0, col: 0 },
+    });
+    const handedOver = gameReducer(after, { type: "handoffDone" });
+    expect(gameReducer(handedOver, { type: "computerFire", seed: 1 })).toBe(
+      handedOver,
+    );
+  });
+
+  it("ends the game on the winning shot without a handoff", () => {
+    let state = twoPlayerBattle();
+    const p2Cells = fleetCells(state.players.p2.board);
+    const p1Free = openCells(state.players.p1.board).filter(
+      (c) =>
+        !fleetCells(state.players.p1.board).some(
+          (f) => f.row === c.row && f.col === c.col,
+        ),
+    );
+    p2Cells.forEach((coord, i) => {
+      if (state.phase === "over") return;
+      state = run(state, { type: "fire", coord }, { type: "handoffDone" });
+      const miss = p1Free[i];
+      if (state.phase === "battle" && miss) {
+        state = run(
+          state,
+          { type: "fire", coord: miss },
+          { type: "handoffDone" },
+        );
+      }
+    });
+    expect(state.phase).toBe("over");
+    expect(state.winner).toBe("p1");
+  });
+
+  it("handoffDone is ignored outside a handoff", () => {
+    const state = twoPlayerBattle();
+    expect(gameReducer(state, { type: "handoffDone" })).toBe(state);
+  });
+
+  it("restart keeps two-player mode", () => {
+    const state = gameReducer(twoPlayerBattle(), { type: "restart" });
+    expect(state).toEqual(initialState("twoPlayer"));
   });
 });
 

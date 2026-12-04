@@ -76,7 +76,10 @@ export type Shot = ShotResult & {
 export type GameState = {
   readonly mode: Mode;
   readonly phase: Phase;
-  /** Whose turn it is to place (placement) or to fire (battle). */
+  /**
+   * Whose turn it is to place (placement) or to fire (battle). During a
+   * handoff, the player the device is being passed to.
+   */
   readonly turn: PlayerId;
   readonly players: Readonly<Record<PlayerId, Player>>;
   readonly lastShot: Shot | null;
@@ -100,4 +103,6 @@ export type GameAction =
   | { readonly type: "start"; readonly seed: number }
   | { readonly type: "fire"; readonly coord: Coord }
   | { readonly type: "computerFire"; readonly seed: number }
+  | { readonly type: "chooseMode"; readonly mode: Mode }
+  | { readonly type: "handoffDone" }
   | { readonly type: "restart" };

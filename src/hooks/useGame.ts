@@ -1,5 +1,5 @@
 import { useEffect, useReducer, type Dispatch } from "react";
-import { gameReducer, initialState } from "../lib/game.ts";
+import { gameReducer, newGame } from "../lib/game.ts";
 import { newSeed } from "../lib/random.ts";
 import type { GameAction, GameState } from "../types/game.ts";
 
@@ -13,9 +13,7 @@ export type UseGame = {
 
 /** The whole game: the reducer, plus a timer that plays the computer's turns. */
 export function useGame(): UseGame {
-  const [state, dispatch] = useReducer(gameReducer, undefined, () =>
-    initialState(),
-  );
+  const [state, dispatch] = useReducer(gameReducer, undefined, () => newGame());
 
   const computerToFire =
     state.phase === "battle" && state.players[state.turn].kind === "computer";

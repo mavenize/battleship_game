@@ -2,7 +2,7 @@
 import { act, renderHook } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { COMPUTER_DELAY_MS, useGame } from "./useGame.ts";
-import { initialState } from "../lib/game.ts";
+import { newGame } from "../lib/game.ts";
 
 beforeEach(() => {
   vi.useFakeTimers();
@@ -12,8 +12,11 @@ afterEach(() => {
   vi.useRealTimers();
 });
 
-/** Places the fleet, starts the battle and fires the player's first shot. */
+/** Picks the computer, places the fleet, starts and fires the first shot. */
 function startAndFire(result: { current: ReturnType<typeof useGame> }) {
+  act(() => {
+    result.current.dispatch({ type: "chooseMode", mode: "computer" });
+  });
   act(() => {
     result.current.dispatch({ type: "shuffle", seed: 1 });
   });
@@ -32,9 +35,9 @@ function shotsOnPlayer(state: ReturnType<typeof useGame>["state"]): number {
 }
 
 describe("useGame", () => {
-  it("starts from the reducer's initial state", () => {
+  it("opens on the mode choice", () => {
     const { result } = renderHook(() => useGame());
-    expect(result.current.state).toEqual(initialState());
+    expect(result.current.state).toEqual(newGame());
   });
 
   it("dispatches computerFire after the delay on the computer's turn", () => {
@@ -68,6 +71,9 @@ describe("useGame", () => {
 
   it("does not fire on the player's turn", () => {
     const { result } = renderHook(() => useGame());
+    act(() => {
+      result.current.dispatch({ type: "chooseMode", mode: "computer" });
+    });
     act(() => {
       result.current.dispatch({ type: "shuffle", seed: 1 });
     });

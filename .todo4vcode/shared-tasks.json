@@ -735,8 +735,8 @@
         "phase-2"
       ],
       "priority": "Should",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 21000,
       "subtasks": [
@@ -760,12 +760,12 @@
     {
       "id": "T-22",
       "text": "T-22 · Two-player mode: mode select and turns",
-      "description": "Goal: Extra credit: choose vs computer or two players on one device.\nFiles: src/sections/ModeSelect.tsx, src/sections/ModeSelect.module.css, src/lib/game.ts, src/lib/game.test.ts, src/App.tsx",
+      "description": "Goal: Extra credit: choose vs computer or two players on one device.\nFiles: src/sections/ModeSelect.tsx, src/sections/ModeSelect.module.css, src/lib/game.ts, src/lib/game.test.ts, src/App.tsx\nChanged:\nsrc/sections/ModeSelect.tsx\nsrc/sections/ModeSelect.module.css\nsrc/lib/game.ts\nsrc/lib/game.test.ts\nsrc/types/game.ts\nsrc/hooks/useGame.ts\nsrc/hooks/useGame.test.ts\nsrc/App.tsx",
       "tags": [
         "phase-2"
       ],
       "priority": "Could",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 22000,
@@ -773,17 +773,17 @@
         {
           "id": "T-22-d1",
           "text": "DoD: ModeSelect offers vs computer or 2 players, and in 2-player mode both players place a fleet",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-22-d2",
           "text": "DoD: The reducer adds a handoff phase between turns, covered by Vitest",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-22-d3",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
