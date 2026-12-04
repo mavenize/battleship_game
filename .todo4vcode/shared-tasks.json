@@ -825,8 +825,8 @@
         "phase-3"
       ],
       "priority": "Should",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 24000,
       "subtasks": [
@@ -855,12 +855,12 @@
     {
       "id": "T-25",
       "text": "T-25 · Deploy to GitHub Pages",
-      "description": "Goal: Publish the static build and document the project.\nFiles: README.md",
+      "description": "Goal: Publish the static build and document the project.\nFiles: README.md\nChanged:\nREADME.md",
       "tags": [
         "phase-3"
       ],
       "priority": "Should",
-      "status": "Todo",
+      "status": "In Progress",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 25000,
@@ -868,7 +868,7 @@
         {
           "id": "T-25-d1",
           "text": "DoD: The built site works from the /battleship_game/ sub-path, checked locally first",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-25-d2",
@@ -878,7 +878,7 @@
         {
           "id": "T-25-d3",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     }
