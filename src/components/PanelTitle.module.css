@@ -14,3 +14,8 @@
   transform: scaleX(0.86);
   text-shadow: var(--text-glow);
 }
+
+/* Focused only to announce the screen, never to be operated: no ring. */
+.title:focus {
+  outline: none;
+}

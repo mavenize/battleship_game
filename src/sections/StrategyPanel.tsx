@@ -60,7 +60,9 @@ export function StrategyPanel({
   return (
     <section className={styles.panel} aria-labelledby={TITLE_ID}>
       <div className={styles.title}>
-        <PanelTitle id={TITLE_ID}>{copy.strategy.title}</PanelTitle>
+        <PanelTitle id={TITLE_ID} focusOnMount>
+          {copy.strategy.title}
+        </PanelTitle>
       </div>
 
       <div className={styles.dock}>

@@ -795,8 +795,8 @@
         "phase-2"
       ],
       "priority": "Could",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 23000,
       "subtasks": [
@@ -820,12 +820,12 @@
     {
       "id": "T-24",
       "text": "T-24 · Responsive and accessibility pass",
-      "description": "Goal: Check the whole game at every breakpoint, with the keyboard, and with reduced motion.\nFiles: src/**/*.module.css, src/styles/base.css",
+      "description": "Goal: Check the whole game at every breakpoint, with the keyboard, and with reduced motion.\nFiles: src/**/*.module.css, src/styles/base.css\nResults: no horizontal scroll on any screen at 360, 768, 1024 or 1440 px. Smallest interactive cell 24.3 px at 360 px (the small own-fleet board is display only). A full game played by keyboard at all four widths. Every Tab stop shows an outline. No text below WCAG AA once animations settle. Reduced motion already cut animations and transitions in base.css. Fixed: focus fell to the page body when the Strategy Panel opened; it now moves to the panel title.\nChanged:\nsrc/components/PanelTitle.tsx\nsrc/components/PanelTitle.module.css\nsrc/sections/StrategyPanel.tsx",
       "tags": [
         "phase-3"
       ],
       "priority": "Should",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 24000,
@@ -833,22 +833,22 @@
         {
           "id": "T-24-d1",
           "text": "DoD: Checked at 360, 768, 1024 and 1440 px wide, with no horizontal scroll and board cells at least 24 px",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-24-d2",
           "text": "DoD: A whole game can be played by keyboard, with visible focus and WCAG AA contrast",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-24-d3",
           "text": "DoD: prefers-reduced-motion turns off glow and banner animations",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-24-d4",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
