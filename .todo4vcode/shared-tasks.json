@@ -385,8 +385,8 @@
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 11000,
       "subtasks": [
@@ -410,12 +410,12 @@
     {
       "id": "T-12",
       "text": "T-12 · App shell and useGame",
-      "description": "Goal: useGame wraps gameReducer and runs the computer's turn. App switches screens on phase.\nFiles: src/hooks/useGame.ts, src/App.tsx, src/App.module.css, src/main.tsx",
+      "description": "Goal: useGame wraps gameReducer and runs the computer's turn. App switches screens on phase.\nFiles: src/hooks/useGame.ts, src/App.tsx, src/App.module.css, src/main.tsx\nChanged:\nsrc/hooks/useGame.ts\nsrc/hooks/useGame.test.ts\nsrc/App.tsx\nsrc/App.module.css\npackage.json\npackage-lock.json",
       "tags": [
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 12000,
@@ -423,22 +423,22 @@
         {
           "id": "T-12-d1",
           "text": "DoD: useGame returns { state, dispatch } from useReducer(gameReducer)",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-12-d2",
           "text": "DoD: On the computer's turn a timeout dispatches computerFire with a fresh seed, and the timeout is cleared on unmount",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-12-d3",
           "text": "DoD: App renders a placeholder for each phase, with no console errors in dev",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-12-d4",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
