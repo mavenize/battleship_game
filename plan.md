@@ -165,7 +165,7 @@ App                              useGame() → { state, dispatch }
 
 ### Where state lives
 
-- **Game state:** one `GameState` object, held by `useGame()` in `App`. It holds the mode, phase, turn, both players' boards, `lastShot`, the computer's hunt memory and the winner. Screens get the slices they need as props, plus `dispatch` or named callbacks. The tree is only three levels deep, so there is no context.
+- **Game state:** one `GameState` object, held by `useGame()` in `App`. It holds the mode, phase, turn, both players' boards, `lastShot` and the winner. The computer keeps no memory of its own: `chooseShot` reads its hunt targets from the hits on ships the board has not yet reported sunk (T-21). Screens get the slices they need as props, plus `dispatch` or named callbacks. The tree is only three levels deep, so there is no context.
 - **Every change is an action** handled by `gameReducer` in `src/lib/game.ts`. The reducer is pure and unit-tested. Randomness (shuffle, the computer's fleet, computer shots) arrives as `action.seed`, which `createRng` turns into a deterministic generator. Event handlers and the timer create the seed. This keeps the reducer pure under React StrictMode, which calls reducers twice, and lets tests replay any game.
 - **The computer's turn:** an effect in `useGame` watches `turn`. When it is the computer's turn, it waits about 700 ms, so the player can read the banner, then dispatches `computerFire`. The cleanup clears the timeout.
 - **Drag state stays local:** `useShipDrag` (pointer position, hover cell, orientation) lives in `StrategyPanel`, and only a valid drop dispatches `placeShip`. In-progress drags never touch the reducer.

@@ -705,8 +705,8 @@
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 20000,
       "subtasks": [
@@ -730,12 +730,12 @@
     {
       "id": "T-21",
       "text": "T-21 · Computer hunts after a hit",
-      "description": "Goal: Extra credit: after a hit, the computer tries neighbouring cells.\nFiles: src/lib/computer.ts, src/lib/computer.test.ts, src/lib/game.ts, src/lib/game.test.ts",
+      "description": "Goal: Extra credit: after a hit, the computer tries neighbouring cells.\nFiles: src/lib/computer.ts, src/lib/computer.test.ts, src/lib/game.ts, src/lib/game.test.ts\nChanged:\nsrc/lib/computer.ts\nsrc/lib/computer.test.ts\nsrc/lib/game.test.ts\nplan.md\ndocs/diagrams/data-flow.excalidraw\ndocs/diagrams/data-flow.svg",
       "tags": [
         "phase-2"
       ],
       "priority": "Should",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 21000,
@@ -743,17 +743,17 @@
         {
           "id": "T-21-d1",
           "text": "DoD: After a hit the computer tries neighbouring cells until that ship sinks, then goes back to random shots",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-21-d2",
           "text": "DoD: Vitest covers the hunt queue and shows it never repeats a shot",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-21-d3",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },

@@ -13,7 +13,7 @@ import {
   receiveAttack,
   shipCells,
 } from "./gameboard.ts";
-import { openCells } from "./computer.ts";
+import { huntTargets, openCells } from "./computer.ts";
 import { FLEET } from "../data/fleet.ts";
 import type { Board, Coord, GameAction, GameState } from "../types/game.ts";
 
@@ -246,6 +246,27 @@ describe("computerFire", () => {
   it("is ignored on the player's turn", () => {
     const state = battle();
     expect(gameReducer(state, { type: "computerFire", seed: 4 })).toBe(state);
+  });
+
+  it("after a hit, fires next to it until that ship sinks", () => {
+    let state = battle(3);
+    let hunted = 0;
+    for (let turn = 0; state.phase === "battle"; turn += 1) {
+      const free = openCells(state.players.p2.board)[0];
+      if (!free) break;
+      state = gameReducer(state, { type: "fire", coord: free });
+      if (state.phase !== "battle") break;
+      const before = state.players.p1.board;
+      const targets = huntTargets(before);
+      state = gameReducer(state, { type: "computerFire", seed: 100 + turn });
+      const shot = state.lastShot;
+      if (targets.length > 0 && shot) {
+        expect(targets).toContainEqual(shot.coord);
+        hunted += 1;
+      }
+    }
+    // The computer did hunt in this game, not only fire at random.
+    expect(hunted).toBeGreaterThan(0);
   });
 });
 
