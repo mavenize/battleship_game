@@ -130,8 +130,8 @@
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 4000,
       "subtasks": [
@@ -165,12 +165,12 @@
     {
       "id": "T-05",
       "text": "T-05 · Gameboard",
-      "description": "Goal: The brief's Gameboard as pure functions: placement, attacks, missed shots and the all-sunk check.\nFiles: src/lib/gameboard.ts, src/lib/gameboard.test.ts",
+      "description": "Goal: The brief's Gameboard as pure functions: placement, attacks, missed shots and the all-sunk check.\nFiles: src/lib/gameboard.ts, src/lib/gameboard.test.ts\nChanged:\nsrc/lib/gameboard.ts\nsrc/lib/gameboard.test.ts",
       "tags": [
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 5000,
@@ -178,32 +178,32 @@
         {
           "id": "T-05-d1",
           "text": "DoD: canPlace rejects off-board and overlapping placements in both orientations",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-05-d2",
           "text": "DoD: placeShip and removeShip return new boards and leave the input unchanged",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-05-d3",
           "text": "DoD: receiveAttack returns hit, miss or sunk, hits the right ship, records misses, and refuses a repeat shot",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-05-d4",
           "text": "DoD: allSunk is true only when every ship on the board is sunk",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-05-d5",
           "text": "DoD: Vitest covers every function above",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-05-d6",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
