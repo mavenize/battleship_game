@@ -640,8 +640,8 @@
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 18000,
       "subtasks": [
@@ -665,12 +665,12 @@
     {
       "id": "T-19",
       "text": "T-19 · Battle screen",
-      "description": "Goal: Enemy board large in the centre, own board small on the left, one shot per turn.\nFiles: src/sections/BattleScreen.tsx, src/sections/BattleScreen.module.css, src/App.tsx",
+      "description": "Goal: Enemy board large in the centre, own board small on the left, one shot per turn.\nFiles: src/sections/BattleScreen.tsx, src/sections/BattleScreen.module.css, src/App.tsx\nChanged:\nsrc/sections/BattleScreen.tsx\nsrc/sections/BattleScreen.module.css\nsrc/components/Board.module.css\nsrc/styles/tokens.css\nsrc/App.tsx",
       "tags": [
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 19000,
@@ -678,22 +678,22 @@
         {
           "id": "T-19-d1",
           "text": "DoD: The enemy board is large in the centre, and the player's own board is small in the left column showing the computer's shots",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-19-d2",
           "text": "DoD: The player fires by clicking a cell. The enemy board is locked during the computer's turn, and the computer fires after a short pause",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-19-d3",
           "text": "DoD: A full game against the computer can be played to the end",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-19-d4",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },

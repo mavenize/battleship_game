@@ -24,7 +24,7 @@
   /* Shot markers. Not in the design, so ours (plan.md, Open questions 6). */
   --color-hit: #ff5a36;
   --color-hit-glow: rgb(255 90 54 / 0.6);
-  --color-sunk: #8f1d12;
+  --color-sunk: rgb(143 29 18 / 0.6);
   --color-miss: rgb(114 239 72 / 0.45);
   --color-preview-ok: rgb(114 239 72 / 0.3);
   --color-preview-bad: rgb(255 90 54 / 0.35);

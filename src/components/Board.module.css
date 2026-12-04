@@ -35,7 +35,8 @@
 }
 
 /* The faint grid continuing past the board edge, as drawn around the Strategy Panel. */
-.place::before {
+.place::before,
+.target::before {
   content: "";
   position: absolute;
   z-index: -1;
@@ -71,16 +72,25 @@
   background-position: var(--lines-position);
 }
 
-/* Above the cells, including a focused one, so ship sprites always take the pointer. */
+/*
+ * Ship sprites. In battle they sit under the cells, so hit and miss markers
+ * show on top of them. In place mode they sit above every cell, including a
+ * focused one, so they always take the pointer as drag handles.
+ */
 .overlay {
   position: absolute;
-  z-index: 2;
+  z-index: 0;
   inset: 0;
   pointer-events: none;
 }
 
+.place .overlay {
+  z-index: 2;
+}
+
 .cell {
   position: relative;
+  z-index: 1;
   display: block;
   width: var(--cell-size);
   height: var(--cell-size);
@@ -96,7 +106,6 @@ button.cell {
 }
 
 button.cell:focus-visible {
-  z-index: 1;
   outline: 3px solid var(--color-neon);
   outline-offset: -3px;
 }
@@ -116,6 +125,11 @@ button.cell:focus-visible {
 
 .ship {
   background: var(--color-preview-ok);
+}
+
+/* In battle the sprites show the ships, and the tint would sit over them. */
+.own .ship {
+  background: none;
 }
 
 /* A miss: a small dim ring. */
