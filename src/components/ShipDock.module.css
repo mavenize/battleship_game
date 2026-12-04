@@ -1,0 +1,24 @@
+/*
+ * Two columns, three rows, as drawn: each row's ships share a waterline at the
+ * bottom. Columns sit two cells apart, centre to centre.
+ */
+.dock {
+  display: grid;
+  grid-template-columns: repeat(2, calc(var(--cell-size) * 1.7));
+  align-items: end;
+  justify-items: center;
+  column-gap: calc(var(--cell-size) * 0.3);
+  row-gap: calc(var(--cell-size) * 0.8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.slot {
+  display: flex;
+  justify-content: center;
+}
+
+.empty {
+  visibility: hidden;
+}

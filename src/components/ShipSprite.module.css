@@ -1,0 +1,45 @@
+/* The sprite's box is the ship's footprint on the board: length x 1 cells. */
+.sprite {
+  position: relative;
+  display: block;
+  flex: none;
+}
+
+.vertical {
+  width: var(--cell-size);
+  height: calc(var(--cell-size) * var(--length));
+}
+
+.horizontal {
+  width: calc(var(--cell-size) * var(--length));
+  height: var(--cell-size);
+}
+
+/* On a board: placed by cell from the board's top-left corner. */
+.placed {
+  position: absolute;
+  top: calc(var(--cell-size) * var(--row));
+  left: calc(var(--cell-size) * var(--col));
+}
+
+/* The image is always drawn bow up, as long as the ship and centred in its box. */
+.image {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: auto;
+  max-width: none;
+  height: calc(var(--cell-size) * var(--length) * 0.97);
+  translate: -50% -50%;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 0 4px var(--color-glow-soft));
+}
+
+.horizontal .image {
+  rotate: 90deg;
+}
+
+.faded {
+  opacity: 0.4;
+}

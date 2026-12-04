@@ -485,8 +485,8 @@
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 14000,
       "subtasks": [
@@ -525,12 +525,12 @@
     {
       "id": "T-15",
       "text": "T-15 · ShipSprite and ShipDock",
-      "description": "Goal: Ship images drawn to board scale, and the dock of unplaced ships.\nFiles: src/components/ShipSprite.tsx, src/components/ShipSprite.module.css, src/components/ShipDock.tsx, src/components/ShipDock.module.css",
+      "description": "Goal: Ship images drawn to board scale, and the dock of unplaced ships.\nFiles: src/components/ShipSprite.tsx, src/components/ShipSprite.module.css, src/components/ShipDock.tsx, src/components/ShipDock.module.css\nChanged:\nsrc/components/ShipSprite.tsx\nsrc/components/ShipSprite.module.css\nsrc/components/ShipDock.tsx\nsrc/components/ShipDock.module.css",
       "tags": [
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 15000,
@@ -538,17 +538,17 @@
         {
           "id": "T-15-d1",
           "text": "DoD: ShipSprite draws a ship to scale with the board's cell size, horizontal or vertical",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-15-d2",
           "text": "DoD: ShipDock shows unplaced ships in the design's two-column layout",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-15-d3",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
