@@ -275,8 +275,8 @@
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 8000,
       "subtasks": [
@@ -300,12 +300,12 @@
     {
       "id": "T-09",
       "text": "T-09 · Game reducer",
-      "description": "Goal: gameReducer: phases, turns, shot results and the winner for a game against the computer.\nFiles: src/lib/game.ts, src/lib/game.test.ts",
+      "description": "Goal: gameReducer: phases, turns, shot results and the winner for a game against the computer.\nFiles: src/lib/game.ts, src/lib/game.test.ts\nChanged:\nsrc/lib/game.ts\nsrc/lib/game.test.ts",
       "tags": [
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 9000,
@@ -313,32 +313,32 @@
         {
           "id": "T-09-d1",
           "text": "DoD: initialState plus the actions placeShip, removeShip, shuffle, clear, start, fire, computerFire and restart",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-09-d2",
           "text": "DoD: start is refused until all six ships are placed, and places the computer's fleet from the action's seed",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-09-d3",
           "text": "DoD: fire sets lastShot, ignores repeat and out-of-turn shots, and passes the turn even after a hit",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-09-d4",
           "text": "DoD: phase becomes over with the right winner once a fleet is sunk",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-09-d5",
           "text": "DoD: The reducer is pure: no Math.random or Date inside, and randomness comes only from action.seed",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-09-d6",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
