@@ -176,6 +176,7 @@ App                              useGame() → { state, dispatch }
 - `tokens.css` holds the neon green, glow, panel and background colours, the cell size and the breakpoints' spacing.
 - Icons are SVG files used as CSS `mask-image`, coloured with `background-color: var(--color-neon)`. That keeps every colour in tokens and needs no SVG component.
 - The board's cell size is a CSS custom property, so `ShipSprite` lengths and the small "own" board scale from one value.
+- **Strategy Panel layout.** Everything is measured in board cells from the design at 1886 × 1280: dock 3.7 cells, gap 2.7, board 14, gap 1, buttons 3.3. `--cell-size` is the largest value up to 64 px that fits both the width and the height, so the designed screen fits a desktop viewport without scrolling. At 768–1023 px the title sits on top, the dock becomes one row of six smaller ships, and the buttons stand in a column beside the board. At 767 px and below the order is title, dock row, a row of buttons, then the board at full width (24 px cells at 360 px). The trash button stays enabled on an empty board, as drawn.
 - The page background in `base.css` is the dark diagonal-stripe texture with a lighter centre. The faint green grid that continues past the board's edge (about four cells, fading out) is drawn by `Board` as a halo in its own coordinate space, so it always lines up with the cells at every width.
 
 ## Tasks

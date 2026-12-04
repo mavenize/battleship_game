@@ -530,8 +530,8 @@
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 15000,
       "subtasks": [
@@ -555,12 +555,12 @@
     {
       "id": "T-16",
       "text": "T-16 · Strategy Panel",
-      "description": "Goal: The designed screen: title, dock, board and the shuffle, trash and start buttons.\nFiles: src/sections/StrategyPanel.tsx, src/sections/StrategyPanel.module.css, src/App.tsx",
+      "description": "Goal: The designed screen: title, dock, board and the shuffle, trash and start buttons.\nFiles: src/sections/StrategyPanel.tsx, src/sections/StrategyPanel.module.css, src/App.tsx\nChanged:\nsrc/sections/StrategyPanel.tsx\nsrc/sections/StrategyPanel.module.css\nsrc/components/ShipDock.module.css\nsrc/App.tsx\nplan.md",
       "tags": [
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 16000,
@@ -568,27 +568,27 @@
         {
           "id": "T-16-d1",
           "text": "DoD: At 1024 px and wider the layout matches the design: dock left, board centre, buttons right, title above",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-16-d2",
           "text": "DoD: Shuffle fills the board randomly and trash clears it",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-16-d3",
           "text": "DoD: Start stays disabled until all six ships are placed, then opens the battle view",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-16-d4",
           "text": "DoD: Layout adapts at 768-1023 and at 767 and below, as set out in plan.md",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-16-d5",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },

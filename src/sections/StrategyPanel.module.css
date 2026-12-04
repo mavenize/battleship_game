@@ -1,0 +1,103 @@
+/*
+ * Everything on this screen is measured in board cells, taken from the design
+ * at 1886 x 1280: dock 3.7 cells wide, a 2.7-cell gap, the 14-cell board,
+ * a 1-cell gap and 3.3-cell buttons. --cell-size is the largest that fits.
+ */
+.panel {
+  --cell-size: min(64px, calc((100vw - 2rem) / 25.5), calc(100vh / 20));
+  --button-size: calc(var(--cell-size) * 3.3);
+  display: grid;
+  grid-template-columns:
+    auto calc(var(--cell-size) * 2.7) auto calc(var(--cell-size) * 1.05)
+    auto;
+  grid-template-areas:
+    "dock . title . buttons"
+    "dock . board . buttons";
+  grid-template-rows: auto 1fr;
+  justify-content: center;
+  align-items: start;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: calc(var(--cell-size) * 2.35) 1rem calc(var(--cell-size) * 1.2);
+  /* The board's grid halo must never cause sideways scrolling. */
+  overflow: clip;
+}
+
+.title {
+  grid-area: title;
+  margin-bottom: calc(var(--cell-size) * 0.45);
+}
+
+.dock {
+  grid-area: dock;
+  margin-top: calc(var(--cell-size) * -0.3);
+}
+
+.board {
+  grid-area: board;
+}
+
+.buttons {
+  grid-area: buttons;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--cell-size) * 0.78);
+}
+
+/* Tablets: title, then the dock as one row, then the board with the buttons beside it. */
+@media (max-width: 1023px) {
+  .panel {
+    --cell-size: min(48px, calc((100vw - 2rem) / 18));
+    --button-size: calc(var(--cell-size) * 2.4);
+    --dock-cell: calc(var(--cell-size) * 0.6);
+    grid-template-columns: auto calc(var(--cell-size) * 0.8) auto;
+    grid-template-areas:
+      "title title title"
+      "dock dock dock"
+      "board . buttons";
+    grid-template-rows: auto auto auto;
+    justify-items: center;
+    padding-top: calc(var(--cell-size) * 1.2);
+  }
+
+  .dock {
+    margin: 0 0 calc(var(--cell-size) * 0.8);
+  }
+
+  .buttons {
+    justify-self: start;
+    gap: calc(var(--cell-size) * 0.5);
+  }
+}
+
+/* Phones: title, dock, a row of buttons, then the board at full width. */
+@media (max-width: 767px) {
+  .panel {
+    --board-border: 2px;
+    --cell-size: min(40px, calc((100vw - 1rem - 4px) / 14));
+    --button-size: 3.25rem;
+    --dock-cell: calc(var(--cell-size) * 0.75);
+    grid-template-columns: auto;
+    grid-template-areas:
+      "title"
+      "dock"
+      "buttons"
+      "board";
+    padding: 1.5rem 0.5rem;
+  }
+
+  .title {
+    margin-bottom: 1rem;
+  }
+
+  .dock {
+    margin-bottom: 1rem;
+  }
+
+  .buttons {
+    flex-direction: row;
+    justify-self: center;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+}

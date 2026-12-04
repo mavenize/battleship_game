@@ -22,3 +22,12 @@
 .empty {
   visibility: hidden;
 }
+
+/* Below desktop the dock is one row of six, at a smaller scale than the board. */
+@media (max-width: 1023px) {
+  .dock {
+    --cell-size: var(--dock-cell, 26px);
+    grid-template-columns: repeat(6, calc(var(--cell-size) * 1.7));
+    column-gap: calc(var(--cell-size) * 0.9);
+  }
+}
