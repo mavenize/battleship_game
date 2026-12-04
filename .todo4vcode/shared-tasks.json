@@ -450,8 +450,8 @@
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 13000,
       "subtasks": [
@@ -480,12 +480,12 @@
     {
       "id": "T-14",
       "text": "T-14 · Board",
-      "description": "Goal: The grid component in place, own and target modes.\nFiles: src/components/Board.tsx, src/components/Board.module.css",
+      "description": "Goal: The grid component in place, own and target modes.\nFiles: src/components/Board.tsx, src/components/Board.module.css\nChanged:\nsrc/components/Board.tsx\nsrc/components/Board.module.css",
       "tags": [
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 14000,
@@ -493,32 +493,32 @@
         {
           "id": "T-14-d1",
           "text": "DoD: Renders BOARD_SIZE x BOARD_SIZE cell buttons in a CSS grid with the design's border and glow",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-14-d6",
           "text": "DoD: In place mode a faint grid continues past the board edge and fades out, as in the design",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-14-d2",
           "text": "DoD: In place and own modes ships are shown. In target mode they stay hidden until sunk",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-14-d3",
           "text": "DoD: Hit, miss and sunk markers, and each cell has an aria-label such as Row 3, column 7, miss",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-14-d4",
           "text": "DoD: Target mode calls onFire only for cells not yet shot",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-14-d5",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },

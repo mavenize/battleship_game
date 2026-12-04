@@ -1,0 +1,151 @@
+/*
+ * The board's size comes from --cell-size, set by the screen that uses it.
+ * Grid lines are drawn at the cell pitch, so they always sit on cell edges.
+ */
+.frame {
+  --halo-cells: 4;
+  --line: var(--grid-line);
+  --line-glow: 6px;
+  /* A crisp line on each cell's top and left edge, over a soft glow band. */
+  --lines:
+    linear-gradient(to right, var(--color-grid) var(--line), transparent 0),
+    linear-gradient(to bottom, var(--color-grid) var(--line), transparent 0),
+    linear-gradient(
+      to right,
+      var(--color-glow-soft) var(--line-glow),
+      transparent 0
+    ),
+    linear-gradient(
+      to bottom,
+      var(--color-glow-soft) var(--line-glow),
+      transparent 0
+    );
+  --lines-position:
+    calc(var(--line) / -2) calc(var(--line) / -2),
+    calc(var(--line) / -2) calc(var(--line) / -2),
+    calc(var(--line-glow) / -2) calc(var(--line-glow) / -2),
+    calc(var(--line-glow) / -2) calc(var(--line-glow) / -2);
+  position: relative;
+  width: max-content;
+  border: var(--board-border) solid var(--color-neon);
+  background: var(--color-board);
+  box-shadow:
+    var(--glow),
+    inset 0 0 10px var(--color-glow-soft);
+}
+
+/* The faint grid continuing past the board edge, as drawn around the Strategy Panel. */
+.place::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: calc(var(--cell-size) * var(--halo-cells) * -1);
+  background-image: var(--lines);
+  background-size: var(--cell-size) var(--cell-size);
+  background-position: var(--lines-position);
+  opacity: 0.7;
+  mask-image:
+    linear-gradient(
+      to right,
+      transparent,
+      #000 calc(var(--cell-size) * var(--halo-cells)),
+      #000 calc(100% - var(--cell-size) * var(--halo-cells)),
+      transparent
+    ),
+    linear-gradient(
+      to bottom,
+      transparent,
+      #000 calc(var(--cell-size) * var(--halo-cells)),
+      #000 calc(100% - var(--cell-size) * var(--halo-cells)),
+      transparent
+    );
+  mask-composite: intersect;
+  pointer-events: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(var(--board-cells), var(--cell-size));
+  background-image: var(--lines);
+  background-size: var(--cell-size) var(--cell-size);
+  background-position: var(--lines-position);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.cell {
+  position: relative;
+  display: block;
+  width: var(--cell-size);
+  height: var(--cell-size);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+button.cell {
+  cursor: pointer;
+}
+
+button.cell:focus-visible {
+  z-index: 1;
+  outline: 3px solid var(--color-neon);
+  outline-offset: -3px;
+}
+
+/* Target mode: a crosshair glow on open cells under the pointer. */
+.target button.cell:not([aria-disabled]):hover {
+  background: var(--color-preview-ok);
+}
+
+.target button.cell[aria-disabled] {
+  cursor: default;
+}
+
+.locked {
+  opacity: 0.8;
+}
+
+.ship {
+  background: var(--color-preview-ok);
+}
+
+/* A miss: a small dim ring. */
+.miss::after {
+  content: "";
+  position: absolute;
+  inset: 36%;
+  border-radius: 50%;
+  background: var(--color-miss);
+}
+
+/* A hit: a bright burst. */
+.hit::after,
+.sunk::after {
+  content: "";
+  position: absolute;
+  inset: 22%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    var(--color-text) 0 18%,
+    var(--color-hit) 30% 62%,
+    transparent 70%
+  );
+  filter: drop-shadow(0 0 6px var(--color-hit-glow));
+}
+
+.sunk {
+  background: var(--color-sunk);
+}
+
+.sunk::after {
+  inset: 26%;
+  filter: none;
+  opacity: 0.85;
+}
