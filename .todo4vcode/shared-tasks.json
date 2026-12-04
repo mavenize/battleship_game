@@ -670,8 +670,8 @@
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 19000,
       "subtasks": [
@@ -700,12 +700,12 @@
     {
       "id": "T-20",
       "text": "T-20 · Game over dialog",
-      "description": "Goal: Announces the winner and restarts the game.\nFiles: src/sections/GameOverDialog.tsx, src/sections/GameOverDialog.module.css, src/App.tsx",
+      "description": "Goal: Announces the winner and restarts the game.\nFiles: src/sections/GameOverDialog.tsx, src/sections/GameOverDialog.module.css, src/App.tsx\nChanged:\nsrc/sections/GameOverDialog.tsx\nsrc/sections/GameOverDialog.module.css\nsrc/App.tsx",
       "tags": [
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 20000,
@@ -713,17 +713,17 @@
         {
           "id": "T-20-d1",
           "text": "DoD: When the phase is over, a dialog over the battle view names the winner and takes focus",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-20-d2",
           "text": "DoD: Play again returns to the Strategy Panel with empty boards",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-20-d3",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },

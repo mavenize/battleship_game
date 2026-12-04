@@ -4,6 +4,7 @@ import { useGame } from "./hooks/useGame.ts";
 import { newSeed } from "./lib/random.ts";
 import { opponentOf } from "./lib/game.ts";
 import { BattleScreen } from "./sections/BattleScreen.tsx";
+import { GameOverDialog } from "./sections/GameOverDialog.tsx";
 import { StrategyPanel } from "./sections/StrategyPanel.tsx";
 import type { Phase } from "./types/game.ts";
 
@@ -55,6 +56,13 @@ export function App() {
       ) : (
         <h1 className={styles.placeholder}>{PLACEHOLDER[state.phase]}</h1>
       )}
+      {state.phase === "over" && state.winner ? (
+        <GameOverDialog
+          winner={state.winner}
+          twoPlayer={state.mode === "twoPlayer"}
+          onPlayAgain={() => dispatch({ type: "restart" })}
+        />
+      ) : null}
     </main>
   );
 }
