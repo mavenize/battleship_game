@@ -14,6 +14,8 @@ export type ShipSpec = {
   readonly id: ShipId;
   readonly name: string;
   readonly length: number;
+  /** URL of the top-down sprite, bow up. */
+  readonly sprite: string;
 };
 
 /** The brief's Ship: its length and how many times it has been hit. */

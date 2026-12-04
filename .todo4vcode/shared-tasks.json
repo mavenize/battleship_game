@@ -350,8 +350,8 @@
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 10000,
       "subtasks": [
@@ -380,12 +380,12 @@
     {
       "id": "T-11",
       "text": "T-11 · Ship sprites",
-      "description": "Goal: The six ship images cut from the design and linked to the fleet data.\nFiles: src/assets/ships/, src/data/fleet.ts",
+      "description": "Goal: The six ship images cut from the design and linked to the fleet data.\nFiles: src/assets/ships/, src/data/fleet.ts\nChanged:\nsrc/assets/ships/patrol.png\nsrc/assets/ships/submarine.png\nsrc/assets/ships/frigate.png\nsrc/assets/ships/destroyer.png\nsrc/assets/ships/cruiser.png\nsrc/assets/ships/carrier.png\nsrc/data/fleet.ts\nsrc/types/game.ts",
       "tags": [
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 11000,
@@ -393,17 +393,17 @@
         {
           "id": "T-11-d1",
           "text": "DoD: Six transparent PNGs cut from the design and trimmed to the hull",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-11-d2",
           "text": "DoD: fleet.ts links each ship to its sprite",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-11-d3",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
