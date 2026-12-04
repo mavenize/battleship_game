@@ -855,12 +855,12 @@
     {
       "id": "T-25",
       "text": "T-25 · Deploy to GitHub Pages",
-      "description": "Goal: Publish the static build and document the project.\nFiles: README.md\nChanged:\nREADME.md",
+      "description": "Goal: Publish the static build and document the project.\nFiles: README.md\nChanged:\nREADME.md\nplan.md\nLive: https://mavenize.github.io/battleship_game/ (gh-pages, built from main at 618281d)",
       "tags": [
         "phase-3"
       ],
       "priority": "Should",
-      "status": "In Progress",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 25000,
@@ -873,7 +873,7 @@
         {
           "id": "T-25-d2",
           "text": "DoD: The gh-pages branch is deployed, and the README has the live link, the scripts and how to play",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-25-d3",
