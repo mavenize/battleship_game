@@ -1,0 +1,2307 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "type": "text",
+      "id": "title",
+      "x": 40,
+      "y": 30,
+      "width": 900,
+      "height": 35,
+      "text": "module-map · Battleship (Vite + React + TypeScript)",
+      "originalText": "module-map · Battleship (Vite + React + TypeScript)",
+      "fontSize": 28,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#1e40af",
+      "roughness": 0,
+      "seed": 100001
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "x": 40,
+      "y": 72,
+      "width": 760,
+      "height": 20,
+      "text": "Arrows point from importer to imported. Dashed = Could (2-player mode).",
+      "originalText": "Arrows point from importer to imported. Dashed = Could (2-player mode).",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100002
+    },
+    {
+      "type": "text",
+      "id": "legend_title",
+      "x": 40,
+      "y": 120,
+      "width": 80,
+      "height": 23,
+      "text": "Layers",
+      "originalText": "Layers",
+      "fontSize": 18,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#1e40af",
+      "roughness": 0,
+      "seed": 100010
+    },
+    {
+      "type": "rectangle",
+      "id": "legend_sw1",
+      "x": 40,
+      "y": 154,
+      "width": 22,
+      "height": 18,
+      "strokeColor": "#c2410c",
+      "backgroundColor": "#fed7aa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 100011
+    },
+    {
+      "type": "text",
+      "id": "legend_t1",
+      "x": 72,
+      "y": 154,
+      "width": 300,
+      "height": 19,
+      "text": "Entry point",
+      "originalText": "Entry point",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100012
+    },
+    {
+      "type": "rectangle",
+      "id": "legend_sw2",
+      "x": 40,
+      "y": 184,
+      "width": 22,
+      "height": 18,
+      "strokeColor": "#1e3a5f",
+      "backgroundColor": "#93c5fd",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 100013
+    },
+    {
+      "type": "text",
+      "id": "legend_t2",
+      "x": 72,
+      "y": 184,
+      "width": 300,
+      "height": 19,
+      "text": "Screens · src/sections/",
+      "originalText": "Screens · src/sections/",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100014
+    },
+    {
+      "type": "rectangle",
+      "id": "legend_sw3",
+      "x": 40,
+      "y": 214,
+      "width": 22,
+      "height": 18,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "#ddd6fe",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 100015
+    },
+    {
+      "type": "text",
+      "id": "legend_t3",
+      "x": 72,
+      "y": 214,
+      "width": 300,
+      "height": 19,
+      "text": "Components · src/components/",
+      "originalText": "Components · src/components/",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100016
+    },
+    {
+      "type": "rectangle",
+      "id": "legend_sw4",
+      "x": 40,
+      "y": 244,
+      "width": 22,
+      "height": 18,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 100017
+    },
+    {
+      "type": "text",
+      "id": "legend_t4",
+      "x": 72,
+      "y": 244,
+      "width": 300,
+      "height": 19,
+      "text": "Hooks / state · src/hooks/",
+      "originalText": "Hooks / state · src/hooks/",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100018
+    },
+    {
+      "type": "rectangle",
+      "id": "legend_sw5",
+      "x": 40,
+      "y": 274,
+      "width": 22,
+      "height": 18,
+      "strokeColor": "#047857",
+      "backgroundColor": "#a7f3d0",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 100019
+    },
+    {
+      "type": "text",
+      "id": "legend_t5",
+      "x": 72,
+      "y": 274,
+      "width": 300,
+      "height": 19,
+      "text": "lib · types · data · styles",
+      "originalText": "lib · types · data · styles",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100020
+    },
+    {
+      "type": "ellipse",
+      "id": "main_tsx",
+      "x": 620,
+      "y": 110,
+      "width": 200,
+      "height": 70,
+      "strokeColor": "#c2410c",
+      "backgroundColor": "#fed7aa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 100030,
+      "boundElements": [
+        {
+          "id": "main_tsx_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "main_tsx_t",
+      "x": 660,
+      "y": 135,
+      "width": 120,
+      "height": 20,
+      "text": "main.tsx",
+      "originalText": "main.tsx",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "main_tsx",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100031
+    },
+    {
+      "type": "text",
+      "id": "main_note",
+      "x": 840,
+      "y": 122,
+      "width": 260,
+      "height": 40,
+      "text": "mounts <App /> into #root\nimports src/styles/*.css",
+      "originalText": "mounts <App /> into #root\nimports src/styles/*.css",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100032
+    },
+    {
+      "type": "arrow",
+      "id": "a_main_app",
+      "x": 720,
+      "y": 182,
+      "width": 0,
+      "height": 56,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          56
+        ]
+      ],
+      "strokeColor": "#c2410c",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 100033
+    },
+    {
+      "type": "rectangle",
+      "id": "app_tsx",
+      "x": 570,
+      "y": 240,
+      "width": 300,
+      "height": 110,
+      "strokeColor": "#c2410c",
+      "backgroundColor": "#fed7aa",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 100040,
+      "boundElements": [
+        {
+          "id": "app_tsx_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "app_tsx_t",
+      "x": 590,
+      "y": 262,
+      "width": 260,
+      "height": 66,
+      "text": "App.tsx\nrenders the screen\nfor state.phase",
+      "originalText": "App.tsx\nrenders the screen\nfor state.phase",
+      "fontSize": 17,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "app_tsx",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100041
+    },
+    {
+      "type": "arrow",
+      "id": "a_app_usegame",
+      "x": 872,
+      "y": 295,
+      "width": 206,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          206,
+          0
+        ]
+      ],
+      "strokeColor": "#c2410c",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 100050
+    },
+    {
+      "type": "text",
+      "id": "a_app_usegame_l",
+      "x": 890,
+      "y": 270,
+      "width": 180,
+      "height": 18,
+      "text": "{ state, dispatch }",
+      "originalText": "{ state, dispatch }",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100051
+    },
+    {
+      "type": "rectangle",
+      "id": "usegame",
+      "x": 1080,
+      "y": 250,
+      "width": 260,
+      "height": 90,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 100052,
+      "boundElements": [
+        {
+          "id": "usegame_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "usegame_t",
+      "x": 1090,
+      "y": 265,
+      "width": 240,
+      "height": 60,
+      "text": "useGame()\nuseReducer(gameReducer)\n+ computer turn timer",
+      "originalText": "useGame()\nuseReducer(gameReducer)\n+ computer turn timer",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "usegame",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100053
+    },
+    {
+      "type": "line",
+      "id": "usegame_to_snippet",
+      "x": 1342,
+      "y": 295,
+      "width": 36,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          36,
+          0
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 1,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "seed": 100060
+    },
+    {
+      "type": "rectangle",
+      "id": "actions_snippet",
+      "x": 1380,
+      "y": 205,
+      "width": 490,
+      "height": 190,
+      "strokeColor": "#1e293b",
+      "backgroundColor": "#1e293b",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "seed": 100061
+    },
+    {
+      "type": "text",
+      "id": "actions_snippet_t",
+      "x": 1396,
+      "y": 215,
+      "width": 460,
+      "height": 226,
+      "text": "// GameAction · src/lib/game.ts\n{ type: \"placeShip\", shipId, at, orientation }\n{ type: \"removeShip\", shipId }\n{ type: \"shuffle\", seed } | { type: \"clear\" }\n{ type: \"start\", seed }\n{ type: \"fire\", at }\n{ type: \"computerFire\", seed }\n{ type: \"handoffDone\" }\n{ type: \"restart\", mode }",
+      "originalText": "// GameAction · src/lib/game.ts\n{ type: \"placeShip\", shipId, at, orientation }\n{ type: \"removeShip\", shipId }\n{ type: \"shuffle\", seed } | { type: \"clear\" }\n{ type: \"start\", seed }\n{ type: \"fire\", at }\n{ type: \"computerFire\", seed }\n{ type: \"handoffDone\" }\n{ type: \"restart\", mode }",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#22c55e",
+      "roughness": 0,
+      "seed": 100062
+    },
+    {
+      "type": "text",
+      "id": "sections_label",
+      "x": 40,
+      "y": 482,
+      "width": 150,
+      "height": 40,
+      "text": "src/sections/\none per phase",
+      "originalText": "src/sections/\none per phase",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#1e3a5f",
+      "roughness": 0,
+      "seed": 200001
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_mode",
+      "x": 200,
+      "y": 470,
+      "width": 230,
+      "height": 80,
+      "strokeColor": "#1e3a5f",
+      "backgroundColor": "#93c5fd",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200010,
+      "boundElements": [
+        {
+          "id": "sec_mode_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "sec_mode_t",
+      "x": 210,
+      "y": 490,
+      "width": 210,
+      "height": 40,
+      "text": "ModeSelect.tsx\nphase: mode",
+      "originalText": "ModeSelect.tsx\nphase: mode",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "sec_mode",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200011
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_strategy",
+      "x": 470,
+      "y": 470,
+      "width": 230,
+      "height": 80,
+      "strokeColor": "#1e3a5f",
+      "backgroundColor": "#93c5fd",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200020,
+      "boundElements": [
+        {
+          "id": "sec_strategy_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "sec_strategy_t",
+      "x": 480,
+      "y": 490,
+      "width": 210,
+      "height": 40,
+      "text": "StrategyPanel.tsx\nphase: placement",
+      "originalText": "StrategyPanel.tsx\nphase: placement",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "sec_strategy",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200021
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_battle",
+      "x": 740,
+      "y": 470,
+      "width": 230,
+      "height": 80,
+      "strokeColor": "#1e3a5f",
+      "backgroundColor": "#93c5fd",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200030,
+      "boundElements": [
+        {
+          "id": "sec_battle_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "sec_battle_t",
+      "x": 750,
+      "y": 490,
+      "width": 210,
+      "height": 40,
+      "text": "BattleScreen.tsx\nphase: battle",
+      "originalText": "BattleScreen.tsx\nphase: battle",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "sec_battle",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200031
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_over",
+      "x": 1010,
+      "y": 470,
+      "width": 230,
+      "height": 80,
+      "strokeColor": "#1e3a5f",
+      "backgroundColor": "#93c5fd",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200040,
+      "boundElements": [
+        {
+          "id": "sec_over_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "sec_over_t",
+      "x": 1020,
+      "y": 490,
+      "width": 210,
+      "height": 40,
+      "text": "GameOverDialog.tsx\nphase: over",
+      "originalText": "GameOverDialog.tsx\nphase: over",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "sec_over",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200041
+    },
+    {
+      "type": "rectangle",
+      "id": "sec_pass",
+      "x": 1280,
+      "y": 470,
+      "width": 230,
+      "height": 80,
+      "strokeColor": "#1e3a5f",
+      "backgroundColor": "#93c5fd",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200050,
+      "boundElements": [
+        {
+          "id": "sec_pass_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "sec_pass_t",
+      "x": 1290,
+      "y": 490,
+      "width": 210,
+      "height": 40,
+      "text": "PassDeviceScreen.tsx\nphase: handoff",
+      "originalText": "PassDeviceScreen.tsx\nphase: handoff",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "sec_pass",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200051
+    },
+    {
+      "type": "arrow",
+      "id": "a_app_mode",
+      "x": 610,
+      "y": 352,
+      "width": 295,
+      "height": 116,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -295,
+          116
+        ]
+      ],
+      "strokeColor": "#c2410c",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200060
+    },
+    {
+      "type": "arrow",
+      "id": "a_app_strategy",
+      "x": 670,
+      "y": 352,
+      "width": 85,
+      "height": 116,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -85,
+          116
+        ]
+      ],
+      "strokeColor": "#c2410c",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200061
+    },
+    {
+      "type": "arrow",
+      "id": "a_app_battle",
+      "x": 740,
+      "y": 352,
+      "width": 115,
+      "height": 116,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          115,
+          116
+        ]
+      ],
+      "strokeColor": "#c2410c",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200062
+    },
+    {
+      "type": "arrow",
+      "id": "a_app_over",
+      "x": 800,
+      "y": 352,
+      "width": 325,
+      "height": 116,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          325,
+          116
+        ]
+      ],
+      "strokeColor": "#c2410c",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200063
+    },
+    {
+      "type": "arrow",
+      "id": "a_app_pass",
+      "x": 850,
+      "y": 352,
+      "width": 545,
+      "height": 116,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          545,
+          116
+        ]
+      ],
+      "strokeColor": "#c2410c",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200064
+    },
+    {
+      "type": "line",
+      "id": "bus_tick_mode",
+      "x": 315,
+      "y": 552,
+      "width": 0,
+      "height": 58,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          58
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "seed": 300001
+    },
+    {
+      "type": "line",
+      "id": "bus_tick_strategy",
+      "x": 585,
+      "y": 552,
+      "width": 0,
+      "height": 58,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          58
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "seed": 300002
+    },
+    {
+      "type": "line",
+      "id": "bus_tick_battle",
+      "x": 855,
+      "y": 552,
+      "width": 0,
+      "height": 58,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          58
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "seed": 300003
+    },
+    {
+      "type": "line",
+      "id": "bus_tick_over",
+      "x": 1125,
+      "y": 552,
+      "width": 0,
+      "height": 58,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          58
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "seed": 300004
+    },
+    {
+      "type": "line",
+      "id": "bus_tick_pass",
+      "x": 1395,
+      "y": 552,
+      "width": 0,
+      "height": 58,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          58
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "seed": 300005
+    },
+    {
+      "type": "line",
+      "id": "bus_line",
+      "x": 315,
+      "y": 610,
+      "width": 1390,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1390,
+          0
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "seed": 300006
+    },
+    {
+      "type": "arrow",
+      "id": "a_bus_shared",
+      "x": 1705,
+      "y": 610,
+      "width": 0,
+      "height": 88,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          88
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 300007
+    },
+    {
+      "type": "text",
+      "id": "bus_label",
+      "x": 1715,
+      "y": 630,
+      "width": 200,
+      "height": 18,
+      "text": "every screen",
+      "originalText": "every screen",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 300008
+    },
+    {
+      "type": "rectangle",
+      "id": "shared_group",
+      "x": 1530,
+      "y": 700,
+      "width": 350,
+      "height": 110,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "seed": 300010
+    },
+    {
+      "type": "text",
+      "id": "shared_group_l",
+      "x": 1544,
+      "y": 708,
+      "width": 300,
+      "height": 18,
+      "text": "shared UI",
+      "originalText": "shared UI",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#6d28d9",
+      "roughness": 0,
+      "seed": 300011
+    },
+    {
+      "type": "rectangle",
+      "id": "cmp_iconbutton",
+      "x": 1545,
+      "y": 735,
+      "width": 160,
+      "height": 60,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "#ddd6fe",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 300012,
+      "boundElements": [
+        {
+          "id": "cmp_iconbutton_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "cmp_iconbutton_t",
+      "x": 1550,
+      "y": 745,
+      "width": 150,
+      "height": 40,
+      "text": "IconButton.tsx\nshuffle·trash·start",
+      "originalText": "IconButton.tsx\nshuffle·trash·start",
+      "fontSize": 13,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cmp_iconbutton",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300013
+    },
+    {
+      "type": "rectangle",
+      "id": "cmp_paneltitle",
+      "x": 1712,
+      "y": 735,
+      "width": 155,
+      "height": 60,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "#ddd6fe",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 300014,
+      "boundElements": [
+        {
+          "id": "cmp_paneltitle_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "cmp_paneltitle_t",
+      "x": 1717,
+      "y": 745,
+      "width": 145,
+      "height": 40,
+      "text": "PanelTitle.tsx\nstencil heading",
+      "originalText": "PanelTitle.tsx\nstencil heading",
+      "fontSize": 13,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cmp_paneltitle",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300015
+    },
+    {
+      "type": "rectangle",
+      "id": "hook_drag",
+      "x": 40,
+      "y": 700,
+      "width": 250,
+      "height": 80,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 300020,
+      "boundElements": [
+        {
+          "id": "hook_drag_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "hook_drag_t",
+      "x": 50,
+      "y": 720,
+      "width": 230,
+      "height": 40,
+      "text": "useShipDrag()\npointer drag + rotate",
+      "originalText": "useShipDrag()\npointer drag + rotate",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "hook_drag",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300021
+    },
+    {
+      "type": "rectangle",
+      "id": "cmp_dock",
+      "x": 340,
+      "y": 700,
+      "width": 200,
+      "height": 80,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "#ddd6fe",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 300030,
+      "boundElements": [
+        {
+          "id": "cmp_dock_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "cmp_dock_t",
+      "x": 350,
+      "y": 720,
+      "width": 180,
+      "height": 40,
+      "text": "ShipDock.tsx\nunplaced ships",
+      "originalText": "ShipDock.tsx\nunplaced ships",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cmp_dock",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300031
+    },
+    {
+      "type": "rectangle",
+      "id": "cmp_sprite",
+      "x": 590,
+      "y": 700,
+      "width": 200,
+      "height": 80,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "#ddd6fe",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 300032,
+      "boundElements": [
+        {
+          "id": "cmp_sprite_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "cmp_sprite_t",
+      "x": 600,
+      "y": 720,
+      "width": 180,
+      "height": 40,
+      "text": "ShipSprite.tsx\n<img>, h or v",
+      "originalText": "ShipSprite.tsx\n<img>, h or v",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cmp_sprite",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300033
+    },
+    {
+      "type": "rectangle",
+      "id": "cmp_board",
+      "x": 840,
+      "y": 690,
+      "width": 290,
+      "height": 100,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "#ddd6fe",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 300034,
+      "boundElements": [
+        {
+          "id": "cmp_board_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "cmp_board_t",
+      "x": 850,
+      "y": 705,
+      "width": 270,
+      "height": 70,
+      "text": "Board.tsx\n14 × 14 cell <button>s\nmode: place | own | target",
+      "originalText": "Board.tsx\n14 × 14 cell <button>s\nmode: place | own | target",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cmp_board",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300035
+    },
+    {
+      "type": "arrow",
+      "id": "a_strategy_drag",
+      "x": 490,
+      "y": 552,
+      "width": 325,
+      "height": 146,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -325,
+          146
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 300040
+    },
+    {
+      "type": "arrow",
+      "id": "a_strategy_dock",
+      "x": 540,
+      "y": 552,
+      "width": 100,
+      "height": 146,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -100,
+          146
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 300041
+    },
+    {
+      "type": "arrow",
+      "id": "a_strategy_board",
+      "x": 650,
+      "y": 552,
+      "width": 270,
+      "height": 136,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          270,
+          136
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 300042
+    },
+    {
+      "type": "arrow",
+      "id": "a_battle_board",
+      "x": 910,
+      "y": 552,
+      "width": 120,
+      "height": 136,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          120,
+          136
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 300043
+    },
+    {
+      "type": "arrow",
+      "id": "a_dock_sprite",
+      "x": 542,
+      "y": 740,
+      "width": 46,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          46,
+          0
+        ]
+      ],
+      "strokeColor": "#6d28d9",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 300044
+    },
+    {
+      "type": "arrow",
+      "id": "a_board_sprite",
+      "x": 838,
+      "y": 740,
+      "width": 46,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -46,
+          0
+        ]
+      ],
+      "strokeColor": "#6d28d9",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 300045
+    },
+    {
+      "type": "text",
+      "id": "components_label",
+      "x": 340,
+      "y": 800,
+      "width": 300,
+      "height": 18,
+      "text": "src/components/",
+      "originalText": "src/components/",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#6d28d9",
+      "roughness": 0,
+      "seed": 300046
+    },
+    {
+      "type": "rectangle",
+      "id": "fd_data",
+      "x": 40,
+      "y": 880,
+      "width": 290,
+      "height": 325,
+      "strokeColor": "#047857",
+      "backgroundColor": "#a7f3d0",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 400001
+    },
+    {
+      "type": "text",
+      "id": "fd_data_h",
+      "x": 56,
+      "y": 892,
+      "width": 200,
+      "height": 20,
+      "text": "src/data/",
+      "originalText": "src/data/",
+      "fontSize": 17,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#047857",
+      "roughness": 0,
+      "seed": 400002
+    },
+    {
+      "type": "text",
+      "id": "fd_data_t",
+      "x": 56,
+      "y": 930,
+      "width": 260,
+      "height": 160,
+      "text": "board.ts\n  BOARD_SIZE = 14\nfleet.ts\n  FLEET: 6 ships\n  id · length · sprite\ncopy.ts\n  \"STRATEGY PANEL\"\n  + all other UI text",
+      "originalText": "board.ts\n  BOARD_SIZE = 14\nfleet.ts\n  FLEET: 6 ships\n  id · length · sprite\ncopy.ts\n  \"STRATEGY PANEL\"\n  + all other UI text",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 400003
+    },
+    {
+      "type": "rectangle",
+      "id": "fd_lib",
+      "x": 380,
+      "y": 880,
+      "width": 800,
+      "height": 325,
+      "strokeColor": "#047857",
+      "backgroundColor": "#a7f3d0",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 400010
+    },
+    {
+      "type": "text",
+      "id": "fd_lib_h",
+      "x": 396,
+      "y": 892,
+      "width": 760,
+      "height": 20,
+      "text": "src/lib/ · pure functions, no React · tested: *.test.ts (Vitest)",
+      "originalText": "src/lib/ · pure functions, no React · tested: *.test.ts (Vitest)",
+      "fontSize": 17,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#047857",
+      "roughness": 0,
+      "seed": 400011
+    },
+    {
+      "type": "text",
+      "id": "lib_game_n",
+      "x": 400,
+      "y": 932,
+      "width": 150,
+      "height": 20,
+      "text": "game.ts",
+      "originalText": "game.ts",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 400012
+    },
+    {
+      "type": "text",
+      "id": "lib_game_f",
+      "x": 590,
+      "y": 933,
+      "width": 560,
+      "height": 19,
+      "text": "gameReducer(state, action) · initialState(mode)",
+      "originalText": "gameReducer(state, action) · initialState(mode)",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 400013
+    },
+    {
+      "type": "line",
+      "id": "lib_trunk",
+      "x": 412,
+      "y": 956,
+      "width": 0,
+      "height": 219,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          219
+        ]
+      ],
+      "strokeColor": "#047857",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 400014
+    },
+    {
+      "type": "line",
+      "id": "lib_br_player",
+      "x": 412,
+      "y": 980,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "strokeColor": "#047857",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 400015
+    },
+    {
+      "type": "text",
+      "id": "lib_player_n",
+      "x": 440,
+      "y": 970,
+      "width": 140,
+      "height": 20,
+      "text": "player.ts",
+      "originalText": "player.ts",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 400016
+    },
+    {
+      "type": "text",
+      "id": "lib_player_f",
+      "x": 590,
+      "y": 971,
+      "width": 560,
+      "height": 19,
+      "text": "createPlayer(kind) · each player owns a board",
+      "originalText": "createPlayer(kind) · each player owns a board",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 400017
+    },
+    {
+      "type": "line",
+      "id": "lib_br_computer",
+      "x": 412,
+      "y": 1015,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "strokeColor": "#047857",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 400018
+    },
+    {
+      "type": "text",
+      "id": "lib_computer_n",
+      "x": 440,
+      "y": 1005,
+      "width": 140,
+      "height": 20,
+      "text": "computer.ts",
+      "originalText": "computer.ts",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 400019
+    },
+    {
+      "type": "text",
+      "id": "lib_computer_f",
+      "x": 590,
+      "y": 1006,
+      "width": 560,
+      "height": 19,
+      "text": "chooseShot(board, rng) · legal only, hunts next to hits",
+      "originalText": "chooseShot(board, rng) · legal only, hunts next to hits",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 400020
+    },
+    {
+      "type": "line",
+      "id": "lib_br_placement",
+      "x": 412,
+      "y": 1050,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "strokeColor": "#047857",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 400021
+    },
+    {
+      "type": "text",
+      "id": "lib_placement_n",
+      "x": 440,
+      "y": 1040,
+      "width": 140,
+      "height": 20,
+      "text": "placement.ts",
+      "originalText": "placement.ts",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 400022
+    },
+    {
+      "type": "text",
+      "id": "lib_placement_f",
+      "x": 590,
+      "y": 1041,
+      "width": 560,
+      "height": 19,
+      "text": "randomFleet(FLEET, BOARD_SIZE, rng) · for shuffle + computer",
+      "originalText": "randomFleet(FLEET, BOARD_SIZE, rng) · for shuffle + computer",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 400023
+    },
+    {
+      "type": "line",
+      "id": "lib_br_gameboard",
+      "x": 412,
+      "y": 1085,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "strokeColor": "#047857",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 400024
+    },
+    {
+      "type": "text",
+      "id": "lib_gameboard_n",
+      "x": 440,
+      "y": 1075,
+      "width": 140,
+      "height": 20,
+      "text": "gameboard.ts",
+      "originalText": "gameboard.ts",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 400025
+    },
+    {
+      "type": "text",
+      "id": "lib_gameboard_f",
+      "x": 590,
+      "y": 1076,
+      "width": 560,
+      "height": 40,
+      "text": "canPlace · placeShip · removeShip\nreceiveAttack → \"hit\" | \"miss\" | \"sunk\" · allSunk",
+      "originalText": "canPlace · placeShip · removeShip\nreceiveAttack → \"hit\" | \"miss\" | \"sunk\" · allSunk",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 400026
+    },
+    {
+      "type": "line",
+      "id": "lib_trunk_ship",
+      "x": 452,
+      "y": 1098,
+      "width": 0,
+      "height": 42,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          42
+        ]
+      ],
+      "strokeColor": "#047857",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 400027
+    },
+    {
+      "type": "line",
+      "id": "lib_br_ship",
+      "x": 452,
+      "y": 1140,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "strokeColor": "#047857",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 400028
+    },
+    {
+      "type": "text",
+      "id": "lib_ship_n",
+      "x": 480,
+      "y": 1130,
+      "width": 100,
+      "height": 20,
+      "text": "ship.ts",
+      "originalText": "ship.ts",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 400029
+    },
+    {
+      "type": "text",
+      "id": "lib_ship_f",
+      "x": 590,
+      "y": 1131,
+      "width": 560,
+      "height": 19,
+      "text": "createShip · hitShip · isSunk",
+      "originalText": "createShip · hitShip · isSunk",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 400030
+    },
+    {
+      "type": "rectangle",
+      "id": "fd_types",
+      "x": 1220,
+      "y": 880,
+      "width": 380,
+      "height": 325,
+      "strokeColor": "#047857",
+      "backgroundColor": "#a7f3d0",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 400040
+    },
+    {
+      "type": "text",
+      "id": "fd_types_h",
+      "x": 1236,
+      "y": 892,
+      "width": 340,
+      "height": 20,
+      "text": "src/types/game.ts",
+      "originalText": "src/types/game.ts",
+      "fontSize": 17,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#047857",
+      "roughness": 0,
+      "seed": 400041
+    },
+    {
+      "type": "rectangle",
+      "id": "types_snippet",
+      "x": 1236,
+      "y": 924,
+      "width": 348,
+      "height": 172,
+      "strokeColor": "#1e293b",
+      "backgroundColor": "#1e293b",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "seed": 400042
+    },
+    {
+      "type": "text",
+      "id": "types_snippet_t",
+      "x": 1248,
+      "y": 934,
+      "width": 330,
+      "height": 170,
+      "text": "type Coord = { row: number;\n  col: number }\ntype Orientation = \"h\" | \"v\"\ntype Ship = { id: ShipId;\n  length: number; hits: number }\ntype ShotResult =\n  \"hit\" | \"miss\" | \"sunk\"\ntype Phase = \"mode\" | \"placement\"\n  | \"battle\" | \"handoff\" | \"over\"",
+      "originalText": "type Coord = { row: number;\n  col: number }\ntype Orientation = \"h\" | \"v\"\ntype Ship = { id: ShipId;\n  length: number; hits: number }\ntype ShotResult =\n  \"hit\" | \"miss\" | \"sunk\"\ntype Phase = \"mode\" | \"placement\"\n  | \"battle\" | \"handoff\" | \"over\"",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#22c55e",
+      "roughness": 0,
+      "seed": 400043
+    },
+    {
+      "type": "rectangle",
+      "id": "fd_styles",
+      "x": 1640,
+      "y": 880,
+      "width": 230,
+      "height": 325,
+      "strokeColor": "#047857",
+      "backgroundColor": "#a7f3d0",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 400050
+    },
+    {
+      "type": "text",
+      "id": "fd_styles_h",
+      "x": 1656,
+      "y": 892,
+      "width": 200,
+      "height": 20,
+      "text": "src/styles/",
+      "originalText": "src/styles/",
+      "fontSize": 17,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#047857",
+      "roughness": 0,
+      "seed": 400051
+    },
+    {
+      "type": "text",
+      "id": "fd_styles_t",
+      "x": 1656,
+      "y": 930,
+      "width": 200,
+      "height": 60,
+      "text": "tokens.css\nfonts.css\nbase.css",
+      "originalText": "tokens.css\nfonts.css\nbase.css",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 400052
+    },
+    {
+      "type": "text",
+      "id": "fd_assets_h",
+      "x": 1656,
+      "y": 1020,
+      "width": 200,
+      "height": 20,
+      "text": "src/assets/",
+      "originalText": "src/assets/",
+      "fontSize": 17,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#047857",
+      "roughness": 0,
+      "seed": 400053
+    },
+    {
+      "type": "text",
+      "id": "fd_assets_t",
+      "x": 1656,
+      "y": 1056,
+      "width": 200,
+      "height": 60,
+      "text": "ships/*.png (6)\nfonts/*.woff2\nbackground",
+      "originalText": "ships/*.png (6)\nfonts/*.woff2\nbackground",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 400054
+    },
+    {
+      "type": "arrow",
+      "id": "a_usegame_lib",
+      "x": 1260,
+      "y": 342,
+      "width": 110,
+      "height": 536,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          498
+        ],
+        [
+          -110,
+          498
+        ],
+        [
+          -110,
+          536
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": null,
+      "endArrowhead": "arrow",
+      "seed": 400060
+    },
+    {
+      "type": "text",
+      "id": "a_usegame_lib_l",
+      "x": 1158,
+      "y": 818,
+      "width": 100,
+      "height": 18,
+      "text": "gameReducer",
+      "originalText": "gameReducer",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#b45309",
+      "roughness": 0,
+      "seed": 400061
+    },
+    {
+      "type": "arrow",
+      "id": "a_drag_lib",
+      "x": 165,
+      "y": 782,
+      "width": 285,
+      "height": 96,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          58
+        ],
+        [
+          285,
+          58
+        ],
+        [
+          285,
+          96
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": null,
+      "endArrowhead": "arrow",
+      "seed": 400062
+    },
+    {
+      "type": "text",
+      "id": "a_drag_lib_l",
+      "x": 176,
+      "y": 818,
+      "width": 100,
+      "height": 18,
+      "text": "canPlace()",
+      "originalText": "canPlace()",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#b45309",
+      "roughness": 0,
+      "seed": 400063
+    },
+    {
+      "type": "arrow",
+      "id": "a_lib_data",
+      "x": 378,
+      "y": 1000,
+      "width": 46,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -46,
+          0
+        ]
+      ],
+      "strokeColor": "#047857",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 400064
+    },
+    {
+      "type": "arrow",
+      "id": "a_lib_types",
+      "x": 1182,
+      "y": 1000,
+      "width": 36,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          36,
+          0
+        ]
+      ],
+      "strokeColor": "#047857",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 400065
+    },
+    {
+      "type": "text",
+      "id": "footnote",
+      "x": 40,
+      "y": 1227,
+      "width": 1700,
+      "height": 18,
+      "text": "Not drawn: every .tsx imports types from src/types/, text from src/data/copy.ts, and its own .module.css, which reads tokens.css.",
+      "originalText": "Not drawn: every .tsx imports types from src/types/, text from src/data/copy.ts, and its own .module.css, which reads tokens.css.",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 400066
+    },
+    {
+      "type": "text",
+      "id": "a_battle_board_l",
+      "x": 1012,
+      "y": 640,
+      "width": 160,
+      "height": 18,
+      "text": "×2: target + own",
+      "originalText": "×2: target + own",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#1e3a5f",
+      "roughness": 0,
+      "seed": 300050
+    },
+    {
+      "type": "rectangle",
+      "id": "cmp_shotbanner",
+      "x": 1290,
+      "y": 700,
+      "width": 210,
+      "height": 80,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "#ddd6fe",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 300051,
+      "boundElements": [
+        {
+          "id": "cmp_shotbanner_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "cmp_shotbanner_t",
+      "x": 1300,
+      "y": 712,
+      "width": 190,
+      "height": 56,
+      "text": "ShotBanner.tsx\nHIT · MISS · SUNK\naria-live",
+      "originalText": "ShotBanner.tsx\nHIT · MISS · SUNK\naria-live",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cmp_shotbanner",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300052
+    },
+    {
+      "type": "arrow",
+      "id": "a_battle_banner",
+      "x": 955,
+      "y": 552,
+      "width": 385,
+      "height": 146,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          385,
+          146
+        ]
+      ],
+      "strokeColor": "#1e3a5f",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 300053
+    },
+    {
+      "type": "line",
+      "id": "lib_br_random",
+      "x": 412,
+      "y": 1175,
+      "width": 20,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "strokeColor": "#047857",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 400031
+    },
+    {
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "roughness": 0,
+      "type": "text",
+      "id": "lib_random_n",
+      "x": 440,
+      "y": 1165,
+      "width": 140,
+      "height": 20,
+      "text": "random.ts",
+      "originalText": "random.ts",
+      "fontSize": 16,
+      "strokeColor": "#374151",
+      "seed": 400032
+    },
+    {
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "roughness": 0,
+      "type": "text",
+      "id": "lib_random_f",
+      "x": 590,
+      "y": 1166,
+      "width": 560,
+      "height": 19,
+      "text": "createRng(seed) · randomness arrives as action.seed",
+      "originalText": "createRng(seed) · randomness arrives as action.seed",
+      "fontSize": 15,
+      "strokeColor": "#64748b",
+      "seed": 400033
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff",
+    "gridSize": 20
+  },
+  "files": {}
+}

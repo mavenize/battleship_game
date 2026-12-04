@@ -1,0 +1,881 @@
+{
+  "format": "todo4vcode-shared-tasks",
+  "version": "1.0.0",
+  "tasks": [
+    {
+      "id": "T-01",
+      "text": "T-01 · Project setup",
+      "description": "Goal: React + TypeScript app on Vite with strict TypeScript, ESLint, Prettier and Vitest, set up as described in CLAUDE.md.\nFiles: package.json, package-lock.json, index.html, vite.config.ts, tsconfig.json, tsconfig.app.json, tsconfig.node.json, eslint.config.js, .prettierrc, .prettierignore, .gitignore, src/main.tsx, src/App.tsx",
+      "tags": [
+        "phase-0"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796381786767,
+      "order": 1000,
+      "subtasks": [
+        {
+          "id": "T-01-d1",
+          "text": "DoD: npm run dev serves an empty page with no console errors",
+          "completed": false
+        },
+        {
+          "id": "T-01-d2",
+          "text": "DoD: npm run typecheck, npm run lint and npm run format:check pass",
+          "completed": false
+        },
+        {
+          "id": "T-01-d5",
+          "text": "DoD: npm test runs Vitest, and npm run check runs lint, format check, tests and build",
+          "completed": false
+        },
+        {
+          "id": "T-01-d3",
+          "text": "DoD: node_modules, build output and .env files are git-ignored",
+          "completed": false
+        },
+        {
+          "id": "T-01-d4",
+          "text": "DoD: npm run build compiles with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-02",
+      "text": "T-02 · Plan and architecture diagrams",
+      "description": "Goal: plan.md with Overview, Decisions, Open questions, Architecture, Tasks and Verification, plus the architecture diagrams in Excalidraw, reviewed by the user.\nFiles: plan.md, docs/diagrams/module-map.excalidraw, docs/diagrams/module-map.svg, docs/diagrams/data-flow.excalidraw, docs/diagrams/data-flow.svg, .mcp.json, .gitignore, CLAUDE.md\nChanged:\nplan.md\nCLAUDE.md\ndocs/diagrams/module-map.excalidraw\ndocs/diagrams/module-map.svg\ndocs/diagrams/data-flow.excalidraw\ndocs/diagrams/data-flow.svg\n.mcp.json\n.gitignore\nproject_brief.md\ndesign_files/battleship_screen.png",
+      "tags": [
+        "phase-0"
+      ],
+      "priority": "Must",
+      "status": "Testing",
+      "completed": false,
+      "createdAt": 1796381786767,
+      "order": 2000,
+      "subtasks": [
+        {
+          "id": "T-02-d1",
+          "text": "DoD: Overview, Decisions (stack named) and Open questions written",
+          "completed": true
+        },
+        {
+          "id": "T-02-d2",
+          "text": "DoD: module-map and data-flow diagrams drawn, rendered and exported to SVG",
+          "completed": true
+        },
+        {
+          "id": "T-02-d3",
+          "text": "DoD: user has approved the diagrams",
+          "completed": true
+        },
+        {
+          "id": "T-02-d4",
+          "text": "DoD: Architecture, Tasks and Verification written from the approved diagrams",
+          "completed": true
+        },
+        {
+          "id": "T-02-d5",
+          "text": "DoD: every task in plan.md is on the board",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "T-03",
+      "text": "T-03 · Types and data",
+      "description": "Goal: Shared game types and every content constant the app reads.\nFiles: src/types/game.ts, src/data/board.ts, src/data/fleet.ts, src/data/copy.ts",
+      "tags": [
+        "phase-1"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 3000,
+      "subtasks": [
+        {
+          "id": "T-03-d1",
+          "text": "DoD: src/types/game.ts exports Coord, Orientation, ShipId, Ship, PlacedShip, Board, ShotResult, Phase, Mode, PlayerId, GameState and GameAction, as string-literal unions with no enums",
+          "completed": false
+        },
+        {
+          "id": "T-03-d2",
+          "text": "DoD: src/data/board.ts exports BOARD_SIZE = 14",
+          "completed": false
+        },
+        {
+          "id": "T-03-d3",
+          "text": "DoD: src/data/fleet.ts exports FLEET with the six ships and lengths from plan.md",
+          "completed": false
+        },
+        {
+          "id": "T-03-d4",
+          "text": "DoD: src/data/copy.ts holds STRATEGY PANEL verbatim plus every other UI string and aria-label",
+          "completed": false
+        },
+        {
+          "id": "T-03-d5",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-04",
+      "text": "T-04 · Ship",
+      "description": "Goal: The brief's Ship factory as pure functions, unit-tested.\nFiles: src/lib/ship.ts, src/lib/ship.test.ts",
+      "tags": [
+        "phase-1"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 4000,
+      "subtasks": [
+        {
+          "id": "T-04-d1",
+          "text": "DoD: createShip(id, length) returns a ship with 0 hits",
+          "completed": false
+        },
+        {
+          "id": "T-04-d2",
+          "text": "DoD: hitShip returns a new ship with one more hit and leaves the original unchanged",
+          "completed": false
+        },
+        {
+          "id": "T-04-d3",
+          "text": "DoD: isSunk is true only once hits reach the ship's length",
+          "completed": false
+        },
+        {
+          "id": "T-04-d4",
+          "text": "DoD: Vitest covers createShip, hitShip and isSunk",
+          "completed": false
+        },
+        {
+          "id": "T-04-d5",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-05",
+      "text": "T-05 · Gameboard",
+      "description": "Goal: The brief's Gameboard as pure functions: placement, attacks, missed shots and the all-sunk check.\nFiles: src/lib/gameboard.ts, src/lib/gameboard.test.ts",
+      "tags": [
+        "phase-1"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 5000,
+      "subtasks": [
+        {
+          "id": "T-05-d1",
+          "text": "DoD: canPlace rejects off-board and overlapping placements in both orientations",
+          "completed": false
+        },
+        {
+          "id": "T-05-d2",
+          "text": "DoD: placeShip and removeShip return new boards and leave the input unchanged",
+          "completed": false
+        },
+        {
+          "id": "T-05-d3",
+          "text": "DoD: receiveAttack returns hit, miss or sunk, hits the right ship, records misses, and refuses a repeat shot",
+          "completed": false
+        },
+        {
+          "id": "T-05-d4",
+          "text": "DoD: allSunk is true only when every ship on the board is sunk",
+          "completed": false
+        },
+        {
+          "id": "T-05-d5",
+          "text": "DoD: Vitest covers every function above",
+          "completed": false
+        },
+        {
+          "id": "T-05-d6",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-06",
+      "text": "T-06 · Player",
+      "description": "Goal: The brief's Player factory: human or computer, each with its own board.\nFiles: src/lib/player.ts, src/lib/player.test.ts",
+      "tags": [
+        "phase-1"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 6000,
+      "subtasks": [
+        {
+          "id": "T-06-d1",
+          "text": "DoD: createPlayer(kind) returns a human or computer player with its own empty board",
+          "completed": false
+        },
+        {
+          "id": "T-06-d2",
+          "text": "DoD: Vitest covers both kinds and shows two players never share a board",
+          "completed": false
+        },
+        {
+          "id": "T-06-d3",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-07",
+      "text": "T-07 · Seeded random and random placement",
+      "description": "Goal: A seeded RNG so reducers stay pure, and randomFleet for the shuffle button and the computer's fleet.\nFiles: src/lib/random.ts, src/lib/random.test.ts, src/lib/placement.ts, src/lib/placement.test.ts",
+      "tags": [
+        "phase-1"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 7000,
+      "subtasks": [
+        {
+          "id": "T-07-d1",
+          "text": "DoD: createRng(seed) returns the same sequence for the same seed",
+          "completed": false
+        },
+        {
+          "id": "T-07-d2",
+          "text": "DoD: randomFleet places all six ships legally on a 14 x 14 board, tested across 1000 seeds",
+          "completed": false
+        },
+        {
+          "id": "T-07-d3",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-08",
+      "text": "T-08 · Computer player",
+      "description": "Goal: chooseShot: random legal shots for the computer.\nFiles: src/lib/computer.ts, src/lib/computer.test.ts",
+      "tags": [
+        "phase-1"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 8000,
+      "subtasks": [
+        {
+          "id": "T-08-d1",
+          "text": "DoD: chooseShot only returns cells that have not been shot",
+          "completed": false
+        },
+        {
+          "id": "T-08-d2",
+          "text": "DoD: A test fires chooseShot until the board is full and finds no repeats",
+          "completed": false
+        },
+        {
+          "id": "T-08-d3",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-09",
+      "text": "T-09 · Game reducer",
+      "description": "Goal: gameReducer: phases, turns, shot results and the winner for a game against the computer.\nFiles: src/lib/game.ts, src/lib/game.test.ts",
+      "tags": [
+        "phase-1"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 9000,
+      "subtasks": [
+        {
+          "id": "T-09-d1",
+          "text": "DoD: initialState plus the actions placeShip, removeShip, shuffle, clear, start, fire, computerFire and restart",
+          "completed": false
+        },
+        {
+          "id": "T-09-d2",
+          "text": "DoD: start is refused until all six ships are placed, and places the computer's fleet from the action's seed",
+          "completed": false
+        },
+        {
+          "id": "T-09-d3",
+          "text": "DoD: fire sets lastShot, ignores repeat and out-of-turn shots, and passes the turn even after a hit",
+          "completed": false
+        },
+        {
+          "id": "T-09-d4",
+          "text": "DoD: phase becomes over with the right winner once a fleet is sunk",
+          "completed": false
+        },
+        {
+          "id": "T-09-d5",
+          "text": "DoD: The reducer is pure: no Math.random or Date inside, and randomness comes only from action.seed",
+          "completed": false
+        },
+        {
+          "id": "T-09-d6",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-10",
+      "text": "T-10 · Styles: tokens, fonts, base",
+      "description": "Goal: Design tokens, the self-hosted stencil font and the page background, taken from the design.\nFiles: src/styles/tokens.css, src/styles/fonts.css, src/styles/base.css, src/assets/fonts/, src/assets/background, src/main.tsx",
+      "tags": [
+        "phase-1"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 10000,
+      "subtasks": [
+        {
+          "id": "T-10-d1",
+          "text": "DoD: Every colour is a token in tokens.css, sampled from battleship_screen.png",
+          "completed": false
+        },
+        {
+          "id": "T-10-d2",
+          "text": "DoD: The stencil title font is self-hosted, and its name and licence are recorded in plan.md",
+          "completed": false
+        },
+        {
+          "id": "T-10-d3",
+          "text": "DoD: The page background (dark texture with a faint green grid) matches the design at 1024 px and wider",
+          "completed": false
+        },
+        {
+          "id": "T-10-d4",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-11",
+      "text": "T-11 · Ship sprites",
+      "description": "Goal: The six ship images cut from the design and linked to the fleet data.\nFiles: src/assets/ships/, src/data/fleet.ts",
+      "tags": [
+        "phase-1"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 11000,
+      "subtasks": [
+        {
+          "id": "T-11-d1",
+          "text": "DoD: Six transparent PNGs cut from the design and trimmed to the hull",
+          "completed": false
+        },
+        {
+          "id": "T-11-d2",
+          "text": "DoD: fleet.ts links each ship to its sprite",
+          "completed": false
+        },
+        {
+          "id": "T-11-d3",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-12",
+      "text": "T-12 · App shell and useGame",
+      "description": "Goal: useGame wraps gameReducer and runs the computer's turn. App switches screens on phase.\nFiles: src/hooks/useGame.ts, src/App.tsx, src/App.module.css, src/main.tsx",
+      "tags": [
+        "phase-1"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 12000,
+      "subtasks": [
+        {
+          "id": "T-12-d1",
+          "text": "DoD: useGame returns { state, dispatch } from useReducer(gameReducer)",
+          "completed": false
+        },
+        {
+          "id": "T-12-d2",
+          "text": "DoD: On the computer's turn a timeout dispatches computerFire with a fresh seed, and the timeout is cleared on unmount",
+          "completed": false
+        },
+        {
+          "id": "T-12-d3",
+          "text": "DoD: App renders a placeholder for each phase, with no console errors in dev",
+          "completed": false
+        },
+        {
+          "id": "T-12-d4",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-13",
+      "text": "T-13 · PanelTitle and IconButton",
+      "description": "Goal: The two shared UI pieces every screen uses.\nFiles: src/components/PanelTitle.tsx, src/components/PanelTitle.module.css, src/components/IconButton.tsx, src/components/IconButton.module.css, src/assets/icons/",
+      "tags": [
+        "phase-2"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 13000,
+      "subtasks": [
+        {
+          "id": "T-13-d1",
+          "text": "DoD: PanelTitle renders an h1 in the stencil font with the green glow",
+          "completed": false
+        },
+        {
+          "id": "T-13-d2",
+          "text": "DoD: IconButton is a button with an aria-label, a visible focus ring and a disabled state",
+          "completed": false
+        },
+        {
+          "id": "T-13-d3",
+          "text": "DoD: Icons are SVG masks coloured from tokens, and shuffle and trash match the design",
+          "completed": false
+        },
+        {
+          "id": "T-13-d4",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-14",
+      "text": "T-14 · Board",
+      "description": "Goal: The grid component in place, own and target modes.\nFiles: src/components/Board.tsx, src/components/Board.module.css",
+      "tags": [
+        "phase-2"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 14000,
+      "subtasks": [
+        {
+          "id": "T-14-d1",
+          "text": "DoD: Renders BOARD_SIZE x BOARD_SIZE cell buttons in a CSS grid with the design's border and glow",
+          "completed": false
+        },
+        {
+          "id": "T-14-d2",
+          "text": "DoD: In place and own modes ships are shown. In target mode they stay hidden until sunk",
+          "completed": false
+        },
+        {
+          "id": "T-14-d3",
+          "text": "DoD: Hit, miss and sunk markers, and each cell has an aria-label such as Row 3, column 7, miss",
+          "completed": false
+        },
+        {
+          "id": "T-14-d4",
+          "text": "DoD: Target mode calls onFire only for cells not yet shot",
+          "completed": false
+        },
+        {
+          "id": "T-14-d5",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-15",
+      "text": "T-15 · ShipSprite and ShipDock",
+      "description": "Goal: Ship images drawn to board scale, and the dock of unplaced ships.\nFiles: src/components/ShipSprite.tsx, src/components/ShipSprite.module.css, src/components/ShipDock.tsx, src/components/ShipDock.module.css",
+      "tags": [
+        "phase-2"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 15000,
+      "subtasks": [
+        {
+          "id": "T-15-d1",
+          "text": "DoD: ShipSprite draws a ship to scale with the board's cell size, horizontal or vertical",
+          "completed": false
+        },
+        {
+          "id": "T-15-d2",
+          "text": "DoD: ShipDock shows unplaced ships in the design's two-column layout",
+          "completed": false
+        },
+        {
+          "id": "T-15-d3",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-16",
+      "text": "T-16 · Strategy Panel",
+      "description": "Goal: The designed screen: title, dock, board and the shuffle, trash and start buttons.\nFiles: src/sections/StrategyPanel.tsx, src/sections/StrategyPanel.module.css, src/App.tsx",
+      "tags": [
+        "phase-2"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 16000,
+      "subtasks": [
+        {
+          "id": "T-16-d1",
+          "text": "DoD: At 1024 px and wider the layout matches the design: dock left, board centre, buttons right, title above",
+          "completed": false
+        },
+        {
+          "id": "T-16-d2",
+          "text": "DoD: Shuffle fills the board randomly and trash clears it",
+          "completed": false
+        },
+        {
+          "id": "T-16-d3",
+          "text": "DoD: Start stays disabled until all six ships are placed, then opens the battle view",
+          "completed": false
+        },
+        {
+          "id": "T-16-d4",
+          "text": "DoD: Layout adapts at 768-1023 and at 767 and below, as set out in plan.md",
+          "completed": false
+        },
+        {
+          "id": "T-16-d5",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-17",
+      "text": "T-17 · Drag-and-drop placement",
+      "description": "Goal: Drag ships from the dock to the board with Pointer Events, and rotate them.\nFiles: src/hooks/useShipDrag.ts, src/sections/StrategyPanel.tsx, src/components/ShipDock.tsx, src/components/Board.tsx",
+      "tags": [
+        "phase-2"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 17000,
+      "subtasks": [
+        {
+          "id": "T-17-d1",
+          "text": "DoD: Ships drag from the dock to the board with both mouse and touch",
+          "completed": false
+        },
+        {
+          "id": "T-17-d2",
+          "text": "DoD: A preview shows whether the drop is valid, and an invalid drop snaps back to the dock",
+          "completed": false
+        },
+        {
+          "id": "T-17-d3",
+          "text": "DoD: Placed ships can be dragged again, rotated by click, tap or the R key, and dragged back to the dock",
+          "completed": false
+        },
+        {
+          "id": "T-17-d4",
+          "text": "DoD: A keyboard user can place a ship without dragging",
+          "completed": false
+        },
+        {
+          "id": "T-17-d5",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-18",
+      "text": "T-18 · ShotBanner",
+      "description": "Goal: Reports each shot's result and whose turn it is.\nFiles: src/components/ShotBanner.tsx, src/components/ShotBanner.module.css",
+      "tags": [
+        "phase-2"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 18000,
+      "subtasks": [
+        {
+          "id": "T-18-d1",
+          "text": "DoD: Shows HIT, MISS or SUNK (with the ship's name) for lastShot, and whose turn it is",
+          "completed": false
+        },
+        {
+          "id": "T-18-d2",
+          "text": "DoD: An aria-live polite region announces each result",
+          "completed": false
+        },
+        {
+          "id": "T-18-d3",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-19",
+      "text": "T-19 · Battle screen",
+      "description": "Goal: Enemy board large in the centre, own board small on the left, one shot per turn.\nFiles: src/sections/BattleScreen.tsx, src/sections/BattleScreen.module.css, src/App.tsx",
+      "tags": [
+        "phase-2"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 19000,
+      "subtasks": [
+        {
+          "id": "T-19-d1",
+          "text": "DoD: The enemy board is large in the centre, and the player's own board is small in the left column showing the computer's shots",
+          "completed": false
+        },
+        {
+          "id": "T-19-d2",
+          "text": "DoD: The player fires by clicking a cell. The enemy board is locked during the computer's turn, and the computer fires after a short pause",
+          "completed": false
+        },
+        {
+          "id": "T-19-d3",
+          "text": "DoD: A full game against the computer can be played to the end",
+          "completed": false
+        },
+        {
+          "id": "T-19-d4",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-20",
+      "text": "T-20 · Game over dialog",
+      "description": "Goal: Announces the winner and restarts the game.\nFiles: src/sections/GameOverDialog.tsx, src/sections/GameOverDialog.module.css, src/App.tsx",
+      "tags": [
+        "phase-2"
+      ],
+      "priority": "Must",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 20000,
+      "subtasks": [
+        {
+          "id": "T-20-d1",
+          "text": "DoD: When the phase is over, a dialog over the battle view names the winner and takes focus",
+          "completed": false
+        },
+        {
+          "id": "T-20-d2",
+          "text": "DoD: Play again returns to the Strategy Panel with empty boards",
+          "completed": false
+        },
+        {
+          "id": "T-20-d3",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-21",
+      "text": "T-21 · Computer hunts after a hit",
+      "description": "Goal: Extra credit: after a hit, the computer tries neighbouring cells.\nFiles: src/lib/computer.ts, src/lib/computer.test.ts, src/lib/game.ts, src/lib/game.test.ts",
+      "tags": [
+        "phase-2"
+      ],
+      "priority": "Should",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 21000,
+      "subtasks": [
+        {
+          "id": "T-21-d1",
+          "text": "DoD: After a hit the computer tries neighbouring cells until that ship sinks, then goes back to random shots",
+          "completed": false
+        },
+        {
+          "id": "T-21-d2",
+          "text": "DoD: Vitest covers the hunt queue and shows it never repeats a shot",
+          "completed": false
+        },
+        {
+          "id": "T-21-d3",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-22",
+      "text": "T-22 · Two-player mode: mode select and turns",
+      "description": "Goal: Extra credit: choose vs computer or two players on one device.\nFiles: src/sections/ModeSelect.tsx, src/sections/ModeSelect.module.css, src/lib/game.ts, src/lib/game.test.ts, src/App.tsx",
+      "tags": [
+        "phase-2"
+      ],
+      "priority": "Could",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 22000,
+      "subtasks": [
+        {
+          "id": "T-22-d1",
+          "text": "DoD: ModeSelect offers vs computer or 2 players, and in 2-player mode both players place a fleet",
+          "completed": false
+        },
+        {
+          "id": "T-22-d2",
+          "text": "DoD: The reducer adds a handoff phase between turns, covered by Vitest",
+          "completed": false
+        },
+        {
+          "id": "T-22-d3",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-23",
+      "text": "T-23 · Pass-device screen",
+      "description": "Goal: Extra credit: hides both boards between turns in 2-player mode.\nFiles: src/sections/PassDeviceScreen.tsx, src/sections/PassDeviceScreen.module.css, src/App.tsx",
+      "tags": [
+        "phase-2"
+      ],
+      "priority": "Could",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 23000,
+      "subtasks": [
+        {
+          "id": "T-23-d1",
+          "text": "DoD: Covers both boards between turns and names the next player",
+          "completed": false
+        },
+        {
+          "id": "T-23-d2",
+          "text": "DoD: Continue dispatches handoffDone, and no board content is visible during the handoff",
+          "completed": false
+        },
+        {
+          "id": "T-23-d3",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-24",
+      "text": "T-24 · Responsive and accessibility pass",
+      "description": "Goal: Check the whole game at every breakpoint, with the keyboard, and with reduced motion.\nFiles: src/**/*.module.css, src/styles/base.css",
+      "tags": [
+        "phase-3"
+      ],
+      "priority": "Should",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 24000,
+      "subtasks": [
+        {
+          "id": "T-24-d1",
+          "text": "DoD: Checked at 360, 768, 1024 and 1440 px wide, with no horizontal scroll and board cells at least 24 px",
+          "completed": false
+        },
+        {
+          "id": "T-24-d2",
+          "text": "DoD: A whole game can be played by keyboard, with visible focus and WCAG AA contrast",
+          "completed": false
+        },
+        {
+          "id": "T-24-d3",
+          "text": "DoD: prefers-reduced-motion turns off glow and banner animations",
+          "completed": false
+        },
+        {
+          "id": "T-24-d4",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "T-25",
+      "text": "T-25 · Deploy to GitHub Pages",
+      "description": "Goal: Publish the static build and document the project.\nFiles: README.md",
+      "tags": [
+        "phase-3"
+      ],
+      "priority": "Should",
+      "status": "Todo",
+      "completed": false,
+      "createdAt": 1796383965795,
+      "order": 25000,
+      "subtasks": [
+        {
+          "id": "T-25-d1",
+          "text": "DoD: The built site works from the /battleship_game/ sub-path, checked locally first",
+          "completed": false
+        },
+        {
+          "id": "T-25-d2",
+          "text": "DoD: The gh-pages branch is deployed, and the README has the live link, the scripts and how to play",
+          "completed": false
+        },
+        {
+          "id": "T-25-d3",
+          "text": "DoD: npm run check passes with no errors or warnings",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

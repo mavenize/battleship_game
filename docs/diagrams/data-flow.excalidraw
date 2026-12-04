@@ -1,0 +1,1746 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "type": "text",
+      "id": "title",
+      "x": 40,
+      "y": 30,
+      "width": 1000,
+      "height": 35,
+      "text": "data-flow · one reducer owns the game, the UI only dispatches",
+      "originalText": "data-flow · one reducer owns the game, the UI only dispatches",
+      "fontSize": 28,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#1e40af",
+      "roughness": 0,
+      "seed": 100001
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "x": 40,
+      "y": 72,
+      "width": 1000,
+      "height": 20,
+      "text": "Single source of truth: GameState in useGame(). Dashed = Could (2-player mode).",
+      "originalText": "Single source of truth: GameState in useGame(). Dashed = Could (2-player mode).",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100002
+    },
+    {
+      "type": "text",
+      "id": "s1_h",
+      "x": 40,
+      "y": 118,
+      "width": 520,
+      "height": 23,
+      "text": "1 · state.phase picks the screen",
+      "originalText": "1 · state.phase picks the screen",
+      "fontSize": 18,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#1e40af",
+      "roughness": 0,
+      "seed": 100003
+    },
+    {
+      "type": "ellipse",
+      "id": "ph_mode",
+      "x": 40,
+      "y": 170,
+      "width": 170,
+      "height": 60,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "seed": 100010,
+      "boundElements": [
+        {
+          "id": "ph_mode_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "ph_mode_t",
+      "x": 80,
+      "y": 190,
+      "width": 90,
+      "height": 20,
+      "text": "mode",
+      "originalText": "mode",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ph_mode",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100011
+    },
+    {
+      "type": "ellipse",
+      "id": "ph_place",
+      "x": 280,
+      "y": 170,
+      "width": 190,
+      "height": 60,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 100012,
+      "boundElements": [
+        {
+          "id": "ph_place_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "ph_place_t",
+      "x": 310,
+      "y": 190,
+      "width": 130,
+      "height": 20,
+      "text": "placement",
+      "originalText": "placement",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ph_place",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100013
+    },
+    {
+      "type": "ellipse",
+      "id": "ph_battle",
+      "x": 560,
+      "y": 170,
+      "width": 170,
+      "height": 60,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "seed": 100014,
+      "boundElements": [
+        {
+          "id": "ph_battle_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "ph_battle_t",
+      "x": 600,
+      "y": 190,
+      "width": 90,
+      "height": 20,
+      "text": "battle",
+      "originalText": "battle",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ph_battle",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100015
+    },
+    {
+      "type": "diamond",
+      "id": "ph_sunk",
+      "x": 800,
+      "y": 155,
+      "width": 170,
+      "height": 90,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 100016,
+      "boundElements": [
+        {
+          "id": "ph_sunk_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "ph_sunk_t",
+      "x": 840,
+      "y": 190,
+      "width": 90,
+      "height": 20,
+      "text": "allSunk?",
+      "originalText": "allSunk?",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ph_sunk",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100017
+    },
+    {
+      "type": "ellipse",
+      "id": "ph_over",
+      "x": 1060,
+      "y": 170,
+      "width": 170,
+      "height": 60,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 100018,
+      "boundElements": [
+        {
+          "id": "ph_over_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "ph_over_t",
+      "x": 1100,
+      "y": 190,
+      "width": 90,
+      "height": 20,
+      "text": "over",
+      "originalText": "over",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ph_over",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100019
+    },
+    {
+      "type": "ellipse",
+      "id": "ph_handoff",
+      "x": 560,
+      "y": 290,
+      "width": 170,
+      "height": 60,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "seed": 100020,
+      "boundElements": [
+        {
+          "id": "ph_handoff_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "ph_handoff_t",
+      "x": 600,
+      "y": 310,
+      "width": 90,
+      "height": 20,
+      "text": "handoff",
+      "originalText": "handoff",
+      "fontSize": 16,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ph_handoff",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 100021
+    },
+    {
+      "type": "arrow",
+      "id": "a_mode_place",
+      "x": 212,
+      "y": 200,
+      "width": 66,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          66,
+          0
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 100030
+    },
+    {
+      "type": "text",
+      "id": "a_mode_place_l",
+      "x": 206,
+      "y": 166,
+      "width": 80,
+      "height": 16,
+      "text": "1P | 2P",
+      "originalText": "1P | 2P",
+      "fontSize": 13,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100031
+    },
+    {
+      "type": "arrow",
+      "id": "a_place_battle",
+      "x": 472,
+      "y": 200,
+      "width": 86,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          86,
+          0
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 100032
+    },
+    {
+      "type": "text",
+      "id": "a_place_battle_l",
+      "x": 488,
+      "y": 176,
+      "width": 60,
+      "height": 16,
+      "text": "start",
+      "originalText": "start",
+      "fontSize": 13,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100033
+    },
+    {
+      "type": "arrow",
+      "id": "a_battle_sunk",
+      "x": 732,
+      "y": 200,
+      "width": 66,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          66,
+          0
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 100034
+    },
+    {
+      "type": "text",
+      "id": "a_battle_sunk_l",
+      "x": 746,
+      "y": 176,
+      "width": 40,
+      "height": 16,
+      "text": "fire",
+      "originalText": "fire",
+      "fontSize": 13,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100035
+    },
+    {
+      "type": "arrow",
+      "id": "a_sunk_over",
+      "x": 972,
+      "y": 200,
+      "width": 86,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          86,
+          0
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 100036
+    },
+    {
+      "type": "text",
+      "id": "a_sunk_over_l",
+      "x": 1000,
+      "y": 176,
+      "width": 40,
+      "height": 16,
+      "text": "yes",
+      "originalText": "yes",
+      "fontSize": 13,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100037
+    },
+    {
+      "type": "arrow",
+      "id": "a_sunk_battle",
+      "x": 885,
+      "y": 153,
+      "width": 240,
+      "height": 15,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -15
+        ],
+        [
+          -240,
+          -15
+        ],
+        [
+          -240,
+          15
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": null,
+      "endArrowhead": "arrow",
+      "seed": 100038
+    },
+    {
+      "type": "text",
+      "id": "a_sunk_battle_l",
+      "x": 680,
+      "y": 118,
+      "width": 200,
+      "height": 16,
+      "text": "no · turn passes",
+      "originalText": "no · turn passes",
+      "fontSize": 13,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100039
+    },
+    {
+      "type": "arrow",
+      "id": "a_battle_handoff",
+      "x": 620,
+      "y": 232,
+      "width": 0,
+      "height": 56,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          56
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 100040
+    },
+    {
+      "type": "text",
+      "id": "a_battle_handoff_l",
+      "x": 486,
+      "y": 252,
+      "width": 130,
+      "height": 16,
+      "text": "2P: after shot",
+      "originalText": "2P: after shot",
+      "fontSize": 13,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100041
+    },
+    {
+      "type": "arrow",
+      "id": "a_handoff_battle",
+      "x": 672,
+      "y": 288,
+      "width": 0,
+      "height": 56,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -56
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 100042
+    },
+    {
+      "type": "text",
+      "id": "a_handoff_battle_l",
+      "x": 680,
+      "y": 252,
+      "width": 110,
+      "height": 16,
+      "text": "handoffDone",
+      "originalText": "handoffDone",
+      "fontSize": 13,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100043
+    },
+    {
+      "type": "arrow",
+      "id": "a_over_place",
+      "x": 1145,
+      "y": 232,
+      "width": 770,
+      "height": 138,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          138
+        ],
+        [
+          -770,
+          138
+        ],
+        [
+          -770,
+          0
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": null,
+      "endArrowhead": "arrow",
+      "seed": 100044
+    },
+    {
+      "type": "text",
+      "id": "a_over_place_l",
+      "x": 860,
+      "y": 350,
+      "width": 200,
+      "height": 16,
+      "text": "restart · new boards",
+      "originalText": "restart · new boards",
+      "fontSize": 13,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 100045
+    },
+    {
+      "type": "rectangle",
+      "id": "state_json",
+      "x": 1330,
+      "y": 110,
+      "width": 520,
+      "height": 336,
+      "strokeColor": "#1e293b",
+      "backgroundColor": "#1e293b",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "seed": 100050
+    },
+    {
+      "type": "text",
+      "id": "state_json_t",
+      "x": 1346,
+      "y": 122,
+      "width": 490,
+      "height": 316,
+      "text": "// GameState after p1 fires at row 3, col 7\n{\n  mode: \"vsComputer\",\n  phase: \"battle\",\n  turn: \"p2\",\n  players: {\n    p1: { kind: \"human\", board: {…} },\n    p2: { kind: \"computer\", board: {\n      ships: [{ id: \"frigate\", length: 4,\n        at: { row: 3, col: 5 },\n        orientation: \"h\", hits: 1 }, …],\n      shots: { \"3,7\": \"hit\" }\n    } }\n  },\n  lastShot: { by: \"p1\", at: { row: 3, col: 7 },\n    result: \"hit\" },  // → ShotBanner\n  ai: { hunt: [] },\n  winner: null\n}",
+      "originalText": "// GameState after p1 fires at row 3, col 7\n{\n  mode: \"vsComputer\",\n  phase: \"battle\",\n  turn: \"p2\",\n  players: {\n    p1: { kind: \"human\", board: {…} },\n    p2: { kind: \"computer\", board: {\n      ships: [{ id: \"frigate\", length: 4,\n        at: { row: 3, col: 5 },\n        orientation: \"h\", hits: 1 }, …],\n      shots: { \"3,7\": \"hit\" }\n    } }\n  },\n  lastShot: { by: \"p1\", at: { row: 3, col: 7 },\n    result: \"hit\" },  // → ShotBanner\n  ai: { hunt: [] },\n  winner: null\n}",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#22c55e",
+      "roughness": 0,
+      "seed": 100051
+    },
+    {
+      "type": "text",
+      "id": "s2_h",
+      "x": 40,
+      "y": 400,
+      "width": 800,
+      "height": 23,
+      "text": "2 · every change goes through dispatch → gameReducer",
+      "originalText": "2 · every change goes through dispatch → gameReducer",
+      "fontSize": 18,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#1e40af",
+      "roughness": 0,
+      "seed": 200001
+    },
+    {
+      "type": "rectangle",
+      "id": "in_dock",
+      "x": 40,
+      "y": 460,
+      "width": 170,
+      "height": 60,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "#ddd6fe",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200010,
+      "boundElements": [
+        {
+          "id": "in_dock_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "in_dock_t",
+      "x": 50,
+      "y": 470,
+      "width": 150,
+      "height": 40,
+      "text": "ShipDock.tsx\npointerdown",
+      "originalText": "ShipDock.tsx\npointerdown",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "in_dock",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200011
+    },
+    {
+      "type": "arrow",
+      "id": "a_dock_drag",
+      "x": 212,
+      "y": 490,
+      "width": 46,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          46,
+          0
+        ]
+      ],
+      "strokeColor": "#6d28d9",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200012
+    },
+    {
+      "type": "rectangle",
+      "id": "in_drag",
+      "x": 260,
+      "y": 450,
+      "width": 270,
+      "height": 80,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200013,
+      "boundElements": [
+        {
+          "id": "in_drag_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "in_drag_t",
+      "x": 270,
+      "y": 460,
+      "width": 250,
+      "height": 60,
+      "text": "useShipDrag() · local only\npointer, hoverCell,\norientation",
+      "originalText": "useShipDrag() · local only\npointer, hoverCell,\norientation",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "in_drag",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200014
+    },
+    {
+      "type": "arrow",
+      "id": "a_drag_can",
+      "x": 532,
+      "y": 490,
+      "width": 36,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          36,
+          0
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200015
+    },
+    {
+      "type": "diamond",
+      "id": "in_can",
+      "x": 570,
+      "y": 445,
+      "width": 160,
+      "height": 90,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 200016,
+      "boundElements": [
+        {
+          "id": "in_can_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "in_can_t",
+      "x": 605,
+      "y": 480,
+      "width": 90,
+      "height": 20,
+      "text": "canPlace?",
+      "originalText": "canPlace?",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "in_can",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200017
+    },
+    {
+      "type": "arrow",
+      "id": "a_can_no",
+      "x": 732,
+      "y": 490,
+      "width": 56,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          56,
+          0
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200018
+    },
+    {
+      "type": "text",
+      "id": "a_can_no_l",
+      "x": 796,
+      "y": 482,
+      "width": 230,
+      "height": 18,
+      "text": "no: ship snaps back",
+      "originalText": "no: ship snaps back",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#64748b",
+      "roughness": 0,
+      "seed": 200019
+    },
+    {
+      "type": "arrow",
+      "id": "a_can_yes",
+      "x": 650,
+      "y": 537,
+      "width": 50,
+      "height": 61,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          50,
+          61
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200020
+    },
+    {
+      "type": "text",
+      "id": "a_can_yes_l",
+      "x": 700,
+      "y": 550,
+      "width": 260,
+      "height": 18,
+      "text": "yes: dispatch placeShip",
+      "originalText": "yes: dispatch placeShip",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#b45309",
+      "roughness": 0,
+      "seed": 200021
+    },
+    {
+      "type": "rectangle",
+      "id": "in_buttons",
+      "x": 40,
+      "y": 590,
+      "width": 300,
+      "height": 60,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "#ddd6fe",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200030,
+      "boundElements": [
+        {
+          "id": "in_buttons_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "in_buttons_t",
+      "x": 50,
+      "y": 600,
+      "width": 280,
+      "height": 40,
+      "text": "StrategyPanel IconButtons\nshuffle · trash · start",
+      "originalText": "StrategyPanel IconButtons\nshuffle · trash · start",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "in_buttons",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200031
+    },
+    {
+      "type": "arrow",
+      "id": "a_buttons_game",
+      "x": 342,
+      "y": 620,
+      "width": 296,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          296,
+          0
+        ]
+      ],
+      "strokeColor": "#6d28d9",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200032
+    },
+    {
+      "type": "text",
+      "id": "a_buttons_game_l",
+      "x": 356,
+      "y": 596,
+      "width": 280,
+      "height": 18,
+      "text": "dispatch shuffle|clear|start",
+      "originalText": "dispatch shuffle|clear|start",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#6d28d9",
+      "roughness": 0,
+      "seed": 200033
+    },
+    {
+      "type": "rectangle",
+      "id": "in_board",
+      "x": 40,
+      "y": 690,
+      "width": 300,
+      "height": 80,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "#ddd6fe",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200040,
+      "boundElements": [
+        {
+          "id": "in_board_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "in_board_t",
+      "x": 50,
+      "y": 700,
+      "width": 280,
+      "height": 60,
+      "text": "Board.tsx · target mode\nclick: row 3, col 7",
+      "originalText": "Board.tsx · target mode\nclick: row 3, col 7",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "in_board",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200041
+    },
+    {
+      "type": "arrow",
+      "id": "a_board_game",
+      "x": 342,
+      "y": 720,
+      "width": 296,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          296,
+          0
+        ]
+      ],
+      "strokeColor": "#6d28d9",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200042
+    },
+    {
+      "type": "text",
+      "id": "a_board_game_l",
+      "x": 356,
+      "y": 696,
+      "width": 280,
+      "height": 18,
+      "text": "dispatch fire, at",
+      "originalText": "dispatch fire, at",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#6d28d9",
+      "roughness": 0,
+      "seed": 200043
+    },
+    {
+      "type": "rectangle",
+      "id": "hub",
+      "x": 640,
+      "y": 600,
+      "width": 320,
+      "height": 150,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200050,
+      "boundElements": [
+        {
+          "id": "hub_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "hub_t",
+      "x": 655,
+      "y": 630,
+      "width": 290,
+      "height": 90,
+      "text": "useGame()\ngameReducer(state, action)\nreturns a new GameState",
+      "originalText": "useGame()\ngameReducer(state, action)\nreturns a new GameState",
+      "fontSize": 17,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "hub",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200051
+    },
+    {
+      "type": "line",
+      "id": "hub_to_json",
+      "x": 962,
+      "y": 600,
+      "width": 368,
+      "height": 152,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          368,
+          -152
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 1,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "seed": 200052
+    },
+    {
+      "type": "rectangle",
+      "id": "lib",
+      "x": 1080,
+      "y": 600,
+      "width": 330,
+      "height": 150,
+      "strokeColor": "#047857",
+      "backgroundColor": "#a7f3d0",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200060,
+      "boundElements": [
+        {
+          "id": "lib_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "lib_t",
+      "x": 1090,
+      "y": 620,
+      "width": 310,
+      "height": 110,
+      "text": "src/lib/ · pure\nreceiveAttack · allSunk\nchooseShot · randomFleet\ncanPlace · placeShip",
+      "originalText": "src/lib/ · pure\nreceiveAttack · allSunk\nchooseShot · randomFleet\ncanPlace · placeShip",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "lib",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200061
+    },
+    {
+      "type": "arrow",
+      "id": "a_hub_lib",
+      "x": 962,
+      "y": 650,
+      "width": 116,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          116,
+          0
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200062
+    },
+    {
+      "type": "text",
+      "id": "a_hub_lib_l",
+      "x": 990,
+      "y": 627,
+      "width": 60,
+      "height": 18,
+      "text": "calls",
+      "originalText": "calls",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#b45309",
+      "roughness": 0,
+      "seed": 200063
+    },
+    {
+      "type": "arrow",
+      "id": "a_lib_hub",
+      "x": 1078,
+      "y": 705,
+      "width": 116,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -116,
+          0
+        ]
+      ],
+      "strokeColor": "#047857",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200064
+    },
+    {
+      "type": "text",
+      "id": "a_lib_hub_l",
+      "x": 968,
+      "y": 712,
+      "width": 110,
+      "height": 18,
+      "text": "new data",
+      "originalText": "new data",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#047857",
+      "roughness": 0,
+      "seed": 200065
+    },
+    {
+      "type": "rectangle",
+      "id": "out_app",
+      "x": 40,
+      "y": 843,
+      "width": 420,
+      "height": 84,
+      "strokeColor": "#c2410c",
+      "backgroundColor": "#fed7aa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 200070,
+      "boundElements": [
+        {
+          "id": "out_app_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "out_app_t",
+      "x": 50,
+      "y": 853,
+      "width": 400,
+      "height": 60,
+      "text": "App.tsx → BattleScreen re-renders:\ntarget Board (large), own Board (small),\nShotBanner \"HIT\" · turn passes",
+      "originalText": "App.tsx → BattleScreen re-renders:\ntarget Board (large), own Board (small),\nShotBanner \"HIT\" · turn passes",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "out_app",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 200071
+    },
+    {
+      "type": "arrow",
+      "id": "a_hub_app",
+      "x": 720,
+      "y": 752,
+      "width": 258,
+      "height": 133,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          133
+        ],
+        [
+          -258,
+          133
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": null,
+      "endArrowhead": "arrow",
+      "seed": 200072
+    },
+    {
+      "type": "text",
+      "id": "a_hub_app_l",
+      "x": 520,
+      "y": 862,
+      "width": 190,
+      "height": 18,
+      "text": "new GameState",
+      "originalText": "new GameState",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#b45309",
+      "roughness": 0,
+      "seed": 200073
+    },
+    {
+      "type": "arrow",
+      "id": "a_app_board",
+      "x": 250,
+      "y": 848,
+      "width": 0,
+      "height": 76,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -76
+        ]
+      ],
+      "strokeColor": "#c2410c",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "endArrowhead": "arrow",
+      "seed": 200074
+    },
+    {
+      "type": "text",
+      "id": "a_app_board_l",
+      "x": 258,
+      "y": 800,
+      "width": 60,
+      "height": 18,
+      "text": "props",
+      "originalText": "props",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#c2410c",
+      "roughness": 0,
+      "seed": 200075
+    },
+    {
+      "type": "rectangle",
+      "id": "fx",
+      "x": 1080,
+      "y": 850,
+      "width": 330,
+      "height": 90,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 300001,
+      "boundElements": [
+        {
+          "id": "fx_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "fx_t",
+      "x": 1090,
+      "y": 865,
+      "width": 310,
+      "height": 60,
+      "text": "useEffect in useGame()\nturn = p2 and p2 is computer\n→ setTimeout(700 ms)",
+      "originalText": "useEffect in useGame()\nturn = p2 and p2 is computer\n→ setTimeout(700 ms)",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "fx",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300002
+    },
+    {
+      "type": "arrow",
+      "id": "a_hub_fx",
+      "x": 880,
+      "y": 752,
+      "width": 198,
+      "height": 123,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          123
+        ],
+        [
+          198,
+          123
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": null,
+      "endArrowhead": "arrow",
+      "seed": 300003
+    },
+    {
+      "type": "text",
+      "id": "a_hub_fx_l",
+      "x": 770,
+      "y": 852,
+      "width": 180,
+      "height": 18,
+      "text": "turn changed",
+      "originalText": "turn changed",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#b45309",
+      "roughness": 0,
+      "seed": 300004
+    },
+    {
+      "type": "arrow",
+      "id": "a_fx_hub",
+      "x": 1078,
+      "y": 915,
+      "width": 138,
+      "height": 163,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -138,
+          0
+        ],
+        [
+          -138,
+          -163
+        ]
+      ],
+      "strokeColor": "#b45309",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "roundness": null,
+      "endArrowhead": "arrow",
+      "seed": 300005
+    },
+    {
+      "type": "text",
+      "id": "a_fx_hub_l",
+      "x": 948,
+      "y": 922,
+      "width": 130,
+      "height": 18,
+      "text": "computerFire",
+      "originalText": "computerFire",
+      "fontSize": 14,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#b45309",
+      "roughness": 0,
+      "seed": 300006
+    },
+    {
+      "type": "rectangle",
+      "id": "ext_none",
+      "x": 1480,
+      "y": 850,
+      "width": 370,
+      "height": 90,
+      "strokeColor": "#dc2626",
+      "backgroundColor": "#fee2e2",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 300010,
+      "boundElements": [
+        {
+          "id": "ext_none_t",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "ext_none_t",
+      "x": 1490,
+      "y": 865,
+      "width": 350,
+      "height": 60,
+      "text": "No server, no localStorage.\nState lives in memory and\nresets on reload.",
+      "originalText": "No server, no localStorage.\nState lives in memory and\nresets on reload.",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ext_none",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300011
+    },
+    {
+      "type": "text",
+      "id": "legend_title",
+      "x": 1480,
+      "y": 600,
+      "width": 80,
+      "height": 23,
+      "text": "Layers",
+      "originalText": "Layers",
+      "fontSize": 18,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#1e40af",
+      "roughness": 0,
+      "seed": 300020
+    },
+    {
+      "type": "rectangle",
+      "id": "legend_sw1",
+      "x": 1480,
+      "y": 634,
+      "width": 22,
+      "height": 18,
+      "strokeColor": "#c2410c",
+      "backgroundColor": "#fed7aa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 300021
+    },
+    {
+      "type": "text",
+      "id": "legend_t1",
+      "x": 1512,
+      "y": 634,
+      "width": 300,
+      "height": 19,
+      "text": "Entry point",
+      "originalText": "Entry point",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300022
+    },
+    {
+      "type": "rectangle",
+      "id": "legend_sw2",
+      "x": 1480,
+      "y": 664,
+      "width": 22,
+      "height": 18,
+      "strokeColor": "#6d28d9",
+      "backgroundColor": "#ddd6fe",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 300023
+    },
+    {
+      "type": "text",
+      "id": "legend_t2",
+      "x": 1512,
+      "y": 664,
+      "width": 300,
+      "height": 19,
+      "text": "Components",
+      "originalText": "Components",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300024
+    },
+    {
+      "type": "rectangle",
+      "id": "legend_sw3",
+      "x": 1480,
+      "y": 694,
+      "width": 22,
+      "height": 18,
+      "strokeColor": "#b45309",
+      "backgroundColor": "#fef3c7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 300025
+    },
+    {
+      "type": "text",
+      "id": "legend_t3",
+      "x": 1512,
+      "y": 694,
+      "width": 300,
+      "height": 19,
+      "text": "State · hooks · phases",
+      "originalText": "State · hooks · phases",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300026
+    },
+    {
+      "type": "rectangle",
+      "id": "legend_sw4",
+      "x": 1480,
+      "y": 724,
+      "width": 22,
+      "height": 18,
+      "strokeColor": "#047857",
+      "backgroundColor": "#a7f3d0",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "seed": 300027
+    },
+    {
+      "type": "text",
+      "id": "legend_t4",
+      "x": 1512,
+      "y": 724,
+      "width": 300,
+      "height": 19,
+      "text": "lib (pure logic)",
+      "originalText": "lib (pure logic)",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300028
+    },
+    {
+      "type": "rectangle",
+      "id": "legend_sw5",
+      "x": 1480,
+      "y": 754,
+      "width": 22,
+      "height": 18,
+      "strokeColor": "#dc2626",
+      "backgroundColor": "#fee2e2",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "seed": 300029
+    },
+    {
+      "type": "text",
+      "id": "legend_t5",
+      "x": 1512,
+      "y": 754,
+      "width": 300,
+      "height": 19,
+      "text": "External (none)",
+      "originalText": "External (none)",
+      "fontSize": 15,
+      "fontFamily": 3,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#374151",
+      "roughness": 0,
+      "seed": 300030
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff",
+    "gridSize": 20
+  },
+  "files": {}
+}
