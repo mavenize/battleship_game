@@ -1,0 +1,16 @@
+.title {
+  margin: 0;
+  font-family: var(--font-stencil);
+  font-weight: 700;
+  /* The design's title is about 1.45 board cells tall. */
+  font-size: calc(var(--cell-size) * 1.45);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-align: center;
+  white-space: nowrap;
+  color: var(--color-neon);
+  /* Stardos is lighter and wider than the design's stencil: thicken and narrow it. */
+  -webkit-text-stroke: 0.025em var(--color-neon);
+  transform: scaleX(0.86);
+  text-shadow: var(--text-glow);
+}

@@ -415,8 +415,8 @@
         "phase-1"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 12000,
       "subtasks": [
@@ -445,12 +445,12 @@
     {
       "id": "T-13",
       "text": "T-13 · PanelTitle and IconButton",
-      "description": "Goal: The two shared UI pieces every screen uses.\nFiles: src/components/PanelTitle.tsx, src/components/PanelTitle.module.css, src/components/IconButton.tsx, src/components/IconButton.module.css, src/assets/icons/",
+      "description": "Goal: The two shared UI pieces every screen uses.\nFiles: src/components/PanelTitle.tsx, src/components/PanelTitle.module.css, src/components/IconButton.tsx, src/components/IconButton.module.css, src/assets/icons/\nChanged:\nsrc/components/PanelTitle.tsx\nsrc/components/PanelTitle.module.css\nsrc/components/IconButton.tsx\nsrc/components/IconButton.module.css\nsrc/assets/icons/shuffle.svg\nsrc/assets/icons/trash.svg\nsrc/assets/icons/start.svg",
       "tags": [
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 13000,
@@ -458,22 +458,22 @@
         {
           "id": "T-13-d1",
           "text": "DoD: PanelTitle renders an h1 in the stencil font with the green glow",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-13-d2",
           "text": "DoD: IconButton is a button with an aria-label, a visible focus ring and a disabled state",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-13-d3",
           "text": "DoD: Icons are SVG masks coloured from tokens, and shuffle and trash match the design",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-13-d4",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
