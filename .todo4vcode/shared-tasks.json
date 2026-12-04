@@ -600,8 +600,8 @@
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796383965795,
       "order": 17000,
       "subtasks": [
@@ -635,12 +635,12 @@
     {
       "id": "T-18",
       "text": "T-18 · ShotBanner",
-      "description": "Goal: Reports each shot's result and whose turn it is.\nFiles: src/components/ShotBanner.tsx, src/components/ShotBanner.module.css",
+      "description": "Goal: Reports each shot's result and whose turn it is.\nFiles: src/components/ShotBanner.tsx, src/components/ShotBanner.module.css\nChanged:\nsrc/components/ShotBanner.tsx\nsrc/components/ShotBanner.module.css\nsrc/components/ShotBanner.test.tsx",
       "tags": [
         "phase-2"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796383965795,
       "order": 18000,
@@ -648,17 +648,17 @@
         {
           "id": "T-18-d1",
           "text": "DoD: Shows HIT, MISS or SUNK (with the ship's name) for lastShot, and whose turn it is",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-18-d2",
           "text": "DoD: An aria-live polite region announces each result",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-18-d3",
           "text": "DoD: npm run check passes with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
