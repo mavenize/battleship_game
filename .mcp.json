@@ -3,10 +3,7 @@
     "excalidraw": {
       "type": "stdio",
       "command": "npx",
-      "args": [
-        "-y",
-        "mcp-excalidraw-server"
-      ],
+      "args": ["-y", "mcp-excalidraw-server"],
       "env": {}
     }
   }

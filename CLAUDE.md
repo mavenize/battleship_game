@@ -283,11 +283,11 @@ Notes:
 
 ### Diagrams to draw
 
-| File         | Shows                                                                                                                                                    | When                                                    |
-| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| `module-map` | The entry point (`main.tsx` / `app/layout.tsx`), each section and component, and their imports from `hooks/`, `lib/`, `data/`, `types/` and `styles/`    | Always                                                  |
-| `data-flow`  | Where state lives, how it moves through props, context and hooks, external APIs, fetch and caching, and (Next.js) the client/server boundary and routes | When the app keeps non-trivial state or fetches data    |
-| `deploy`     | Build output, hosting, and environment or secrets handling                                                                                               | Always for Next.js; for Vite when there is more than a static `dist/` |
+| File         | Shows                                                                                                                                                   | When                                                                  |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| `module-map` | The entry point (`main.tsx` / `app/layout.tsx`), each section and component, and their imports from `hooks/`, `lib/`, `data/`, `types/` and `styles/`   | Always                                                                |
+| `data-flow`  | Where state lives, how it moves through props, context and hooks, external APIs, fetch and caching, and (Next.js) the client/server boundary and routes | When the app keeps non-trivial state or fetches data                  |
+| `deploy`     | Build output, hosting, and environment or secrets handling                                                                                              | Always for Next.js; for Vite when there is more than a static `dist/` |
 
 Every diagram is saved twice: `docs/diagrams/<name>.excalidraw` is the editable source, and `docs/diagrams/<name>.svg` is the export that `plan.md` embeds.
 
@@ -304,14 +304,14 @@ Diagram conventions (these win where the skill's general advice differs):
 
 - Labels match real names: file names, component names, hook names and API routes.
 - One colour per layer, taken from the skill's palette, with a small legend:
-  | Layer                                                  | Palette entry | Fill / stroke         |
-  | ------------------------------------------------------ | ------------- | --------------------- |
+  | Layer                                                              | Palette entry | Fill / stroke         |
+  | ------------------------------------------------------------------ | ------------- | --------------------- |
   | Entry point (`main.tsx`, `App.tsx` / `app/layout.tsx`, `page.tsx`) | Start/Trigger | `#fed7aa` / `#c2410c` |
-  | Sections                                               | Tertiary      | `#93c5fd` / `#1e3a5f` |
-  | Components                                             | AI/LLM        | `#ddd6fe` / `#6d28d9` |
-  | State, hooks, context, route handlers, `server/`       | Decision      | `#fef3c7` / `#b45309` |
-  | Data, types, lib, styles, assets                       | End/Success   | `#a7f3d0` / `#047857` |
-  | External services                                      | Warning       | `#fee2e2` / `#dc2626` |
+  | Sections                                                           | Tertiary      | `#93c5fd` / `#1e3a5f` |
+  | Components                                                         | AI/LLM        | `#ddd6fe` / `#6d28d9` |
+  | State, hooks, context, route handlers, `server/`                   | Decision      | `#fef3c7` / `#b45309` |
+  | Data, types, lib, styles, assets                                   | End/Success   | `#a7f3d0` / `#047857` |
+  | External services                                                  | Warning       | `#fee2e2` / `#dc2626` |
 - Arrows point from importer to imported, or from data source to consumer. Label any arrow whose meaning is not obvious.
 - On Next.js projects, draw the client/server boundary as a dashed line, and mark every `"use client"` component.
 
@@ -431,4 +431,3 @@ git subtree push --prefix dist origin gh-pages
 ```
 
 The site is served from a sub-path such as `/battleship_game/`. The Vite config above already handles this: `base: "./"` makes the page, scripts, fonts and images load from relative paths. Before deploying, check it by serving `dist/` from a folder named `battleship_game` and opening `/battleship_game/`, or with `npm run preview`.
-

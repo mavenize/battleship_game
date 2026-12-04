@@ -5,12 +5,12 @@
     {
       "id": "T-01",
       "text": "T-01 · Project setup",
-      "description": "Goal: React + TypeScript app on Vite with strict TypeScript, ESLint, Prettier and Vitest, set up as described in CLAUDE.md.\nFiles: package.json, package-lock.json, index.html, vite.config.ts, tsconfig.json, tsconfig.app.json, tsconfig.node.json, eslint.config.js, .prettierrc, .prettierignore, .gitignore, src/main.tsx, src/App.tsx",
+      "description": "Goal: React + TypeScript app on Vite with strict TypeScript, ESLint, Prettier and Vitest, set up as described in CLAUDE.md.\nFiles: package.json, package-lock.json, index.html, vite.config.ts, tsconfig.json, tsconfig.app.json, tsconfig.node.json, eslint.config.js, .prettierrc, .prettierignore, .gitignore, src/main.tsx, src/App.tsx\nChanged:\npackage.json\npackage-lock.json\nindex.html\nvite.config.ts\ntsconfig.json\ntsconfig.app.json\ntsconfig.node.json\neslint.config.js\n.prettierrc\n.prettierignore\n.gitignore\nsrc/main.tsx\nsrc/App.tsx\nplan.md\nCLAUDE.md\nREADME.md\n.mcp.json",
       "tags": [
         "phase-0"
       ],
       "priority": "Must",
-      "status": "Todo",
+      "status": "Testing",
       "completed": false,
       "createdAt": 1796381786767,
       "order": 1000,
@@ -18,27 +18,27 @@
         {
           "id": "T-01-d1",
           "text": "DoD: npm run dev serves an empty page with no console errors",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-01-d2",
           "text": "DoD: npm run typecheck, npm run lint and npm run format:check pass",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-01-d5",
           "text": "DoD: npm test runs Vitest, and npm run check runs lint, format check, tests and build",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-01-d3",
           "text": "DoD: node_modules, build output and .env files are git-ignored",
-          "completed": false
+          "completed": true
         },
         {
           "id": "T-01-d4",
           "text": "DoD: npm run build compiles with no errors or warnings",
-          "completed": false
+          "completed": true
         }
       ]
     },
@@ -50,8 +50,8 @@
         "phase-0"
       ],
       "priority": "Must",
-      "status": "Testing",
-      "completed": false,
+      "status": "Done",
+      "completed": true,
       "createdAt": 1796381786767,
       "order": 2000,
       "subtasks": [

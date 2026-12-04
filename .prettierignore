@@ -1,0 +1,7 @@
+dist
+package-lock.json
+.todo4vcode
+docs/diagrams
+design_files
+.claude
+project_brief.md

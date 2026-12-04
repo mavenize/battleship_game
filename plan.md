@@ -20,6 +20,8 @@ No other screens are drawn: no battle view, no hit or miss markers, no game-over
 
 **Vite + React + TypeScript.** None of the backend triggers in `CLAUDE.md` apply. The game runs on one device, the computer opponent runs in the browser, and nothing is stored on a server: no accounts, saved games, leaderboards or online multiplayer. The build is a static `dist/` that deploys to GitHub Pages.
 
+**Tooling versions (T-01).** The current `create-vite` React template ships oxlint and TypeScript 7. `CLAUDE.md` requires ESLint, and `typescript-eslint` supports TypeScript only up to 6.0, so oxlint is replaced by the standard ESLint flat config (`@eslint/js`, `typescript-eslint`, `react-hooks`, `react-refresh`) and TypeScript is pinned to `~6.0`. Move to TypeScript 7 once `typescript-eslint` supports it.
+
 ### Game logic
 
 - **Pure data and functions instead of mutating classes.** The brief suggests a `Ship` or `Gameboard` class whose `hit()` mutates the object. React state must not be mutated, so `src/lib/` uses factories that return readonly plain data, plus pure functions that return new values. The public interface the brief asks for stays the same:
